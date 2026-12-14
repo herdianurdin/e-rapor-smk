@@ -32,19 +32,32 @@ Administrator menyiapkan:
 - alokasi waktu;
 - dimensi dan subdimensi sasaran;
 - tujuan/capaian yang diharapkan;
-- guru koordinator dan/atau fasilitator.
+- satu guru koordinator penanggung jawab untuk setiap kegiatan/kelompok;
+- satu atau beberapa guru fasilitator.
 
-## 4. Pengelolaan guru
+## 4. Pengelolaan koordinator dan fasilitator
 
-Guru yang ditugaskan melihat kegiatan dan peserta yang menjadi tanggung jawabnya, mencatat hasil asesmen, menentukan capaian, dan menyiapkan deskripsi.
+Pembagian kewenangan berikut telah disepakati untuk MVP:
 
-Model satu koordinator dengan beberapa fasilitator merupakan usulan rancangan yang belum dikunci secara final.
+**Koordinator**
+- menjadi penanggung jawab akhir untuk kegiatan/kelompok;
+- memeriksa progres dan kelengkapan penilaian;
+- memeriksa serta mengoreksi masukan fasilitator;
+- menggabungkan hasil asesmen yang relevan;
+- menyusun dan menyelesaikan satu deskripsi akhir per siswa per semester.
+
+**Fasilitator**
+- mengakses kegiatan, kelompok, dan peserta yang ditugaskan;
+- mencatat hasil pengamatan dan penilaian sesuai tanggung jawabnya;
+- memberikan catatan/bukti asesmen kepada koordinator.
+
+Satu kegiatan/kelompok memiliki satu koordinator dan dapat memiliki beberapa fasilitator. Jika tidak ada fasilitator, koordinator dapat menjalankan seluruh proses.
 
 ## 5. Penilaian
 
-Referensi tahapan yang dibahas untuk perkembangan kompetensi adalah Berkembang, Cakap, dan Mahir. Pemetaan harus mengikuti pedoman/profil lulusan yang berlaku dan tidak boleh dianggap sebagai nilai angka atau dirata-ratakan seperti nilai mapel.
+Referensi tahapan perkembangan kompetensi yang dibahas adalah Berkembang, Cakap, dan Mahir. Pemetaan harus mengikuti pedoman/profil lulusan yang berlaku dan tidak boleh dianggap sebagai nilai angka atau dirata-ratakan seperti nilai mapel.
 
-Deskripsi harus berbasis bukti asesmen dan dapat diperiksa/diedit oleh guru.
+Deskripsi harus berbasis bukti asesmen. Koordinator bertanggung jawab memastikan hasil akhir akurat, tidak menggandakan klaim capaian, dan dapat diperiksa/diedit sebelum diselesaikan.
 
 ## 6. Pelaporan rapor
 

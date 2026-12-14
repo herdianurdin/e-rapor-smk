@@ -31,7 +31,9 @@ Mengacu pada Panduan Pembelajaran dan Asesmen Edisi Revisi 2025, rapor sekurang-
 
 Cover, urutan halaman, tata letak, dan elemen tambahan merupakan rancangan penyajian yang dapat ditentukan sekolah selama komponen minimal terpenuhi.
 
-PKL dicantumkan sebagai mata pelajaran pada rapor utama saat relevan dan dapat memiliki Rapor PKL terperinci.
+PKL merupakan mata pelajaran pada struktur SMK dan memiliki **Rapor PKL terperinci**. Rapor PKL memuat skor dan deskripsi per TP, catatan pembimbing/instruktur, serta kehadiran selama PKL, mengikuti acuan Panduan PKL 2024 dan pola e-Rapor SMK 2025.1.
+
+Kebutuhan satu nilai numerik ringkas PKL pada tabel mata pelajaran rapor semester utama pernah dimasukkan dalam rancangan produk. Namun, sumber resmi yang ditinjau menampilkan Rapor PKL berbasis skor per TP dan tidak menjadi dasar untuk mengarang formula rata-rata DUDI, laporan, dan presentasi. Perlu keputusan terpisah apakah nilai ringkas tersebut dibutuhkan serta bagaimana pemetaannya (OQ-027). Sampai diputuskan, jangan membuat perhitungan agregat otomatis.
 
 ## 3. Pengaturan administrator
 
@@ -81,6 +83,7 @@ Validasi memeriksa komponen wajib sesuai kondisi siswa, termasuk nilai mapel, de
 - PDF per siswa.
 - PDF gabungan per kelas (usulan yang perlu dikonfirmasi dalam spesifikasi akhir).
 - Leger kelas sebagai keluaran pendukung.
+- Rapor PKL terperinci per siswa sebagai dokumen khusus.
 
 KHS sementara dikeluarkan dari cakupan MVP.
 

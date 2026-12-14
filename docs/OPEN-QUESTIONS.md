@@ -12,16 +12,15 @@ Dokumen ini hanya memuat hal yang benar-benar belum diputuskan atau memerlukan v
 | OQ-005 | Apa syarat, proses tindak lanjut, dan konsekuensi status “naik bersyarat” menurut kebijakan sekolah? | Keputusan kenaikan kelas |
 | OQ-006 | Bagaimana rumus nilai transkrip untuk setiap mapel jika terdapat beberapa nilai semester? | Validitas transkrip |
 | OQ-007 | Bagaimana format transkrip resmi yang berlaku diterapkan untuk SMK dan kurikulum sasaran? | Dokumen kelulusan |
-| OQ-008 | Apakah nilai DUDI, laporan PKL, dan presentasi/sidang berupa tiga nilai komponen tunggal atau diturunkan dari beberapa indikator/rubrik? | Nilai akhir PKL |
-| OQ-009 | Bagaimana TP/nilai per TP PKL dihubungkan dengan tiga komponen nilai akhir PKL? | Konsistensi Rapor PKL |
-| OQ-010 | Apakah guru koordinator kokurikuler menjadi satu-satunya pengisi hasil akhir, atau fasilitator juga dapat mengisi bagian asesmen? | Hak akses kokurikuler |
+| OQ-027 | Apakah rapor utama perlu menampilkan satu nilai numerik ringkas untuk mata pelajaran PKL selain skor/deskripsi per TP pada Rapor PKL? Jika perlu, bagaimana nilai ringkas itu dibentuk tanpa membuat rata-rata instrumen yang tidak sesuai panduan? | Konsistensi nilai PKL pada rapor utama dan Rapor PKL |
+| OQ-028 | Apakah administrator diberi kewenangan input nilai PKL selain guru pembimbing, dan apa batasnya? Panduan e-Rapor SMK 2025.1 memperbolehkan keduanya menginput. | Matriks hak akses, tanggung jawab penilaian, dan audit perubahan nilai PKL |
 
 ## Prioritas menengah
 
 | ID | Pertanyaan | Dampak |
 |---|---|---|
 | OQ-011 | Daftar predikat ekstrakurikuler final apa yang digunakan sekolah? | Konsistensi rapor |
-| OQ-012 | Apakah penempatan siswa PKL dapat terdiri dari beberapa mitra dalam satu periode? | Struktur kelompok dan nilai PKL |
+| OQ-012 | Bagaimana alur dan pencatatan satu siswa yang menjalani PKL di beberapa tempat/rencana dalam satu periode, termasuk pemetaan bukti dan capaian TP lintas tempat? | Kelompok, perencanaan, dan rekap asesmen PKL |
 | OQ-013 | Apakah PDF gabungan per kelas wajib pada MVP atau PDF per siswa cukup untuk tahap awal? | Kebutuhan cetak |
 | OQ-014 | Apakah titimangsa rapor berlaku sama untuk seluruh sekolah atau dapat berbeda per rombel? | Pengaturan tanggal rapor |
 | OQ-015 | Siapa yang menyetujui koreksi setelah rapor terbit dan kapan versi baru boleh diterbitkan? | Audit dan integritas arsip |
@@ -37,7 +36,6 @@ Dokumen ini hanya memuat hal yang benar-benar belum diputuskan atau memerlukan v
 | OQ-023 | Bagaimana pembaruan aplikasi dan migrasi data dilakukan tanpa merusak arsip sekolah? | Pemeliharaan |
 | OQ-024 | Bagaimana akses publik, domain, HTTPS, dan Cloudflare Tunnel dikelola dengan aman? | Paparan internet |
 | OQ-025 | Apa aturan rinci kata sandi, pembatasan login gagal, dan timeout sesi? | Keamanan akun |
-| OQ-026 | Apakah wizard konfigurasi awal perlu menjadi bagian MVP atau cukup menggunakan panduan konfigurasi manual? | Pengalaman instalasi |
 
 ## Bukan pertanyaan yang perlu dibuka ulang kecuali ada alasan baru
 
@@ -48,8 +46,8 @@ Dokumen ini hanya memuat hal yang benar-benar belum diputuskan atau memerlukan v
 - Hak akses guru mengikuti penugasan aktif.
 - Input data master manual dan impor Excel sama-sama tersedia; impor awal tidak mencakup nilai historis.
 - Kurikulum produk hanya Kurikulum Merdeka.
-- TP mapel dikelola masing-masing guru.
-- Formula mapel: jika STS aktif, RTP + STS + SAS; tanpa STS, RTP + SAS. Bobot aktif harus berjumlah 100% pada formula persentase.
+- TP mapel reguler dikelola masing-masing guru.
+- Formula mapel reguler: jika STS aktif, RTP + STS + SAS; tanpa STS, RTP + SAS. Bobot aktif harus berjumlah 100% pada formula persentase.
 - Ambang nilai internal diatur per semester 1–6 dan hanya menjadi indikator, bukan keputusan otomatis.
 - Satu semester aktif dalam satu waktu; status Persiapan, Aktif, dan Ditutup.
 - Semester berikutnya dapat disiapkan; semester Ditutup hanya dapat dibuka kembali oleh administrator dengan alasan dan audit.
@@ -59,15 +57,28 @@ Dokumen ini hanya memuat hal yang benar-benar belum diputuskan atau memerlukan v
 - Arah UI Clean Minimal dengan sentuhan Soft & Friendly; WCAG 2.2 AA menjadi sasaran.
 - Penilaian menggunakan tabel seperti spreadsheet, mendukung keyboard dan salin-tempel Excel dengan validasi.
 - Akses LAN dan online (hosting/VPS) menjadi sasaran; Cloudflare Tunnel opsi tambahan, bukan dependensi.
-- PKL standar kelas XII untuk SMK tiga tahun.
+- PKL standar kelas XII untuk SMK tiga tahun; asesmen PKL berbasis TP.
+- Penilaian instruktur DUDI, laporan, dan presentasi menjadi bukti/instrumen asesmen, bukan tiga angka yang dirata-ratakan.
+- Nilai PKL dicatat per TP dengan skala 0–100 dan deskripsi; Rapor PKL juga mencakup catatan dan kehadiran.
+- Instruktur DUDI tidak memiliki akun pada MVP; guru pembimbing memasukkan informasi asesmen dari instruktur. Kewenangan input administratif oleh administrator masih perlu diputuskan (OQ-028).
 - Penerbitan rapor dapat dilakukan administrator dan wali kelas sesuai cakupan.
 - KHS sementara dikeluarkan dari MVP.
+- Kokurikuler memiliki satu koordinator penanggung jawab dan dapat memiliki beberapa fasilitator; koordinator memeriksa/menggabungkan hasil.
+- Wizard konfigurasi awal termasuk MVP dan dapat dihentikan/dilanjutkan kembali.
 
 ## Keputusan/rekomendasi yang ditutup dengan catatan
 
 | ID | Hasil | Catatan |
 |---|---|---|
-| OQ-001 | Ditutup | Jika STS aktif, formula memakai RTP, STS, dan SAS. Jika STS tidak aktif, formula hanya RTP dan SAS. Sumber STS dapat berupa rata-rata TP atau input manual; penggunaan bersama RTP merupakan kebijakan yang diterima dalam rancangan. |
+| OQ-001 | Ditutup | Jika STS aktif, formula memakai RTP, STS, dan SAS. Jika STS tidak aktif, formula hanya RTP dan SAS. Sumber STS dapat berupa rata-rata TP atau input manual; penggunaan bersama RTP merupakan kebijakan rancangan yang diterima. |
+| OQ-008 | Ditutup dan keputusan lama digantikan | Nilai DUDI, laporan, dan presentasi bukan tiga komponen nilai akhir yang wajib dihitung rata-rata. Ketiganya merupakan instrumen/bukti asesmen akhir untuk menilai ketercapaian TP berdasarkan keseluruhan bukti. |
+| OQ-009 | Ditutup | Penilaian direkam pada tiap TP untuk setiap siswa dengan skor 0–100 dan deskripsi ketercapaian. Nilai per TP ditetapkan berdasarkan bukti asesmen awal, proses, dan akhir; tidak dihitung otomatis dari rata-rata tiga instrumen. |
+| OQ-010 | Ditutup | Satu koordinator bertanggung jawab pada kegiatan/kelompok; beberapa fasilitator dapat mencatat pengamatan/penilaian. Koordinator memeriksa, mengoreksi, menggabungkan, dan menyelesaikan deskripsi akhir. |
 | OQ-017 | Ditutup | Hanya satu semester berstatus Aktif pada satu waktu; semester berikutnya dapat disiapkan sebelum diaktifkan. |
 | OQ-019 | Ditutup sebagai rekomendasi | Disarankan backup harian otomatis bila server mendukung, serta backup manual kapan saja dan sebelum pembaruan/perubahan besar. Bukan jadwal wajib untuk setiap sekolah. |
 | OQ-020 | Ditutup sebagai rekomendasi | Disarankan satu salinan di luar server, enkripsi, pemeriksaan integritas, dan uji restore berkala. Retensi awal 7 harian, 4 mingguan, 3 bulanan hanya titik awal yang dapat disesuaikan. |
+| OQ-026 | Ditutup | Wizard konfigurasi awal disetujui sebagai kebutuhan MVP; proses dapat dihentikan dan dilanjutkan kembali. |
+
+## Catatan acuan untuk pertanyaan yang tersisa
+
+Panduan PKL Edisi Revisi 2024 memperbolehkan pelaksanaan PKL di lebih dari satu tempat untuk memenuhi lingkup kompetensi. Karena itu, pertanyaan OQ-012 bukan lagi apakah beberapa tempat diperbolehkan, melainkan bagaimana aplikasi mencatat beberapa rencana/tempat dan menggabungkan bukti capaian TP.

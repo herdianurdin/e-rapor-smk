@@ -1,7 +1,7 @@
 # Cakupan Produk Awal
 
 **Status:** rancangan cakupan MVP  
-**Versi dokumen:** 0.2.0  
+**Versi dokumen:** 0.2.1  
 **Pembaruan:** 14 Desember 2026
 
 ## 1. Dalam cakupan MVP
@@ -13,6 +13,7 @@
 - Data guru, siswa, program/konsentrasi, rombel, keanggotaan rombel, mata pelajaran, dan penugasan.
 - Input manual serta impor Excel data master/penempatan dengan validasi, pratinjau, dan konfirmasi.
 - Akun Administrator dan Guru; satu guru dapat memiliki banyak penugasan.
+- Wizard konfigurasi awal saat instalasi: dapat dihentikan dan dilanjutkan kembali.
 
 ### B. Penilaian intrakurikuler
 - CP sebagai referensi nasional yang relevan.
@@ -29,7 +30,9 @@
 - PDF per siswa; PDF gabungan per kelas masih perlu keputusan final.
 - Ekstrakurikuler dengan predikat dan deskripsi.
 - Kokurikuler dengan delapan dimensi profil lulusan dan satu deskripsi gabungan per siswa per semester.
-- PKL sebagai mata pelajaran dan Rapor PKL terperinci.
+- PKL sebagai mata pelajaran dengan asesmen berbasis TP dan Rapor PKL terperinci: skor 0–100 dan deskripsi per TP, catatan pembimbing/instruktur, serta kehadiran.
+- Penilaian instruktur DUDI, laporan, dan presentasi menjadi bukti asesmen; tidak dirata-ratakan sebagai tiga nilai akhir terpisah.
+- Pemetaan satu nilai numerik ringkas PKL ke rapor semester utama masih terbuka (OQ-027).
 
 ### D. Akhir tahun dan kelulusan
 - Indikator kenaikan kelas dan keputusan sekolah.
@@ -61,12 +64,11 @@
 - Otomasi keputusan naik kelas/kelulusan.
 - MFA dan Single Sign-On.
 - Integrasi notifikasi eksternal.
-- Wizard konfigurasi awal: masih usulan, menunggu persetujuan.
 - Arsitektur, pilihan teknologi, database, API, dan skills/instruksi AI agent.
 
 ## 3. Batas tanggung jawab aplikasi
 
-Aplikasi membantu pencatatan, pemeriksaan, perhitungan, dan penerbitan dokumen internal. Aplikasi tidak menentukan sendiri kenaikan kelas atau kelulusan, tidak menerbitkan ijazah nasional, dan tidak menggantikan kewajiban pelaporan sekolah melalui sistem pemerintah yang berlaku.
+Aplikasi membantu pencatatan, pemeriksaan, pengolahan, dan penerbitan dokumen internal. Aplikasi tidak menentukan sendiri kenaikan kelas atau kelulusan, tidak menerbitkan ijazah nasional, dan tidak menggantikan kewajiban pelaporan sekolah melalui sistem pemerintah yang berlaku.
 
 ## 4. Prinsip perubahan cakupan
 

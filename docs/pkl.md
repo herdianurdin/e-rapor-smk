@@ -1,22 +1,22 @@
 # Modul Praktik Kerja Lapangan (PKL)
 
+**Status:** kebutuhan produk; asesmen diselaraskan dengan Panduan PKL 2024 dan panduan e-Rapor SMK 2025.1.
+
 ## 1. Istilah dan kedudukan
 
-Gunakan istilah resmi **Praktik Kerja Lapangan (PKL)**, bukan Prakerin, pada menu, dokumentasi, dan dokumen aplikasi. PKL diperlakukan sebagai mata pelajaran intrakurikuler SMK dan memiliki hasil belajar pada rapor utama serta dokumen Rapor PKL terperinci.
+Gunakan istilah resmi **Praktik Kerja Lapangan (PKL)** pada menu, dokumentasi, dan dokumen aplikasi. PKL merupakan mata pelajaran intrakurikuler SMK. Modul PKL menyediakan pengelolaan kegiatan, asesmen berbasis Tujuan Pembelajaran (TP), serta dokumen Rapor PKL terperinci.
+
+Rapor PKL terperinci harus dibedakan dari rapor semester utama. Rapor PKL menampilkan capaian per TP. Kebutuhan satu nilai ringkasan mata pelajaran PKL pada rapor utama pernah disepakati sebagai kebutuhan produk, tetapi cara penurunan/pemetaan nilainya belum ditetapkan. Jangan membuat rumus otomatis sebelum pertanyaan OQ-027 diputuskan.
 
 ## 2. Penempatan standar
 
-Untuk SMK program tiga tahun, struktur nasional Kurikulum Merdeka menempatkan PKL pada kelas XII dengan durasi sekurang-kurangnya satu semester/16 minggu efektif sesuai struktur yang berlaku. Konfigurasi awal aplikasi:
+Untuk SMK program tiga tahun, rancangan standar menempatkan PKL di kelas XII paling sedikit satu semester atau 16 minggu efektif, sesuai struktur kurikulum yang berlaku. Kelas XI bukan pilihan standar pada konfigurasi awal. Pengecualian harus mempunyai dasar dan diverifikasi sekolah terhadap ketentuan yang berlaku.
 
-- tingkat: XII;
-- dasar: struktur nasional SMK tiga tahun;
-- kelas XI bukan pilihan standar.
+Panduan PKL 2024 menjelaskan bahwa satu peserta didik dapat melaksanakan PKL di lebih dari satu tempat untuk memenuhi lingkup kompetensi yang hendak dicapai. Oleh karena itu aplikasi tidak boleh mengunci model satu siswa–satu tempat PKL untuk seluruh periode. Detail pengelolaan beberapa tempat, urutan penempatan, dan penggabungan bukti asesmen masih perlu dirinci (OQ-012).
 
-Jika sekolah meminta pengaturan kelas XI, hal itu harus diperlakukan sebagai pengecualian yang memerlukan dasar KSP dan verifikasi kesesuaian ketentuan oleh sekolah. Aplikasi tidak boleh menampilkan kelas XI sebagai opsi standar yang setara tanpa peringatan.
+## 3. CP, elemen, TP, dan perencanaan
 
-## 3. Pengelolaan TP
-
-TP PKL dikelola administrator dalam aplikasi berdasarkan CP/elemen PKL dan penyusunan sekolah bersama dunia kerja. TP perlu relevan dengan program/konsentrasi serta aktivitas di tempat PKL.
+PKL disusun sekolah bersama dunia kerja. Dunia kerja berkontribusi dalam mengidentifikasi pekerjaan dan kompetensi yang dapat dilaksanakan. Berdasarkan CP dan elemen PKL, sekolah bersama dunia kerja menyusun TP/ATP dan program kegiatan yang kontekstual dengan konsentrasi keahlian serta pekerjaan pada setiap tempat PKL.
 
 Empat elemen yang menjadi referensi rancangan:
 1. internalisasi dan penerapan soft skills;
@@ -24,71 +24,139 @@ Empat elemen yang menjadi referensi rancangan:
 3. peningkatan dan pengembangan hard skills;
 4. penyiapan kemandirian berwirausaha.
 
-TP PKL berbeda dari TP mata pelajaran reguler yang dikelola guru masing-masing.
+Aplikasi menyediakan referensi TP per elemen/kurikulum. Administrator memelihara dan memasukkan referensi tersebut berdasarkan hasil penyusunan sekolah bersama dunia kerja. TP PKL bukan TP mata pelajaran reguler yang dikelola guru mapel masing-masing.
 
-## 4. Administrator
+Sebelum penilaian, pembimbing PKL membuat rencana untuk pekerjaan/proyek dan tempat pelaksanaan. Mengacu pola e-Rapor SMK 2025.1, informasi rencana sekurang-kurangnya mencakup:
+- nomor/urutan rencana;
+- nomor SK penugasan PKL sekolah;
+- tempat/alamat PKL;
+- pekerjaan atau proyek yang diamati/dilaksanakan;
+- tanggal mulai dan selesai;
+- nama instruktur/pembimbing DUDI.
+
+Rencana dibuat sesuai kelompok dan penugasan pembimbing. Satu siswa dapat memiliki lebih dari satu rencana/tempat bila diperlukan untuk mencapai kompetensi.
+
+## 4. Kelompok dan tanggung jawab
+
+### Administrator
 
 Administrator mengelola:
-- data mitra/tempat PKL;
-- data instruktur DUDI;
+- data tempat/mitra PKL dan instruktur DUDI;
 - periode pelaksanaan;
-- kelompok PKL;
-- anggota kelompok;
-- guru pembimbing sekolah;
-- rencana penilaian;
-- TP PKL;
-- monitoring kelengkapan hasil.
+- referensi CP/elemen/TP PKL;
+- kelompok PKL berdasarkan kesesuaian pembimbing internal dan instruktur DUDI;
+- anggota kelompok dan penugasan guru pembimbing;
+- pemantauan kelengkapan perencanaan, penilaian, dan Rapor PKL;
+- input nilai PKL sebagai fungsi administratif bila diperlukan, dengan pencatatan audit.
 
-Satu tempat PKL dapat menampung beberapa siswa. Satu kelompok dapat dibentuk sesuai pembimbing sekolah/instruktur/penugasan. Struktur rinci kelompok perlu disesuaikan dengan alur resmi yang digunakan sebagai pembanding.
+Panduan e-Rapor SMK 2025.1 memperbolehkan administrator maupun guru yang ditugaskan sebagai pembimbing untuk melakukan input nilai PKL. Dalam rancangan produk ini, guru pembimbing tetap menjadi penanggung jawab pertimbangan pedagogis atas capaian TP; administrator dapat membantu proses input sesuai kewenangannya. Setiap perubahan nilai oleh administrator harus tercatat pada audit log. Rincian hak akses ini masih perlu diputuskan (OQ-028).
 
-## 5. Guru pembimbing
+### Guru pembimbing PKL
 
-Guru menggunakan akun guru biasa dan memperoleh menu PKL berdasarkan penugasan. Guru dapat:
-- melihat kelompok dan siswa bimbingan;
-- mencatat tempat dan periode;
-- memasukkan penilaian dari DUDI;
-- menilai laporan PKL;
-- memasukkan nilai presentasi/sidang pertanggungjawaban;
-- memeriksa TP dan deskripsi;
-- menyelesaikan penilaian PKL.
+Guru menggunakan akun Guru dan memperoleh akses berdasarkan penugasan. Guru dapat:
+- melihat kelompok dan siswa bimbingannya;
+- membuat atau mengelola rencana penilaian untuk tempat dan pekerjaan/proyek;
+- berkoordinasi dengan instruktur DUDI;
+- mencatat hasil asesmen awal, proses, dan akhir;
+- menginput skor dan deskripsi ketercapaian untuk setiap TP setiap siswa;
+- mencatat catatan proses pembimbing dan instruktur;
+- mencatat rekap ketidakhadiran PKL;
+- bertanggung jawab memeriksa dasar bukti dan menetapkan skor/deskripsi TP;
+- menyelesaikan penilaian dan Rapor PKL sesuai kewenangan.
 
-Instruktur DUDI tidak perlu mempunyai akun aplikasi pada MVP. Guru memasukkan hasil penilaian yang disampaikan instruktur.
+### Instruktur DUDI
 
-## 6. Komponen nilai yang disepakati sebagai rancangan sekolah
+Instruktur DUDI membimbing, memantau, dan menilai pekerjaan peserta didik serta memberi informasi perkembangan kepada sekolah. **Instruktur DUDI tidak memerlukan akun aplikasi pada MVP.** Guru pembimbing memasukkan hasil penilaian dan catatan yang diterima dari instruktur. Peran instruktur tetap dicantumkan pada data rencana dan dokumen Rapor PKL.
 
-Tiga komponen:
-1. nilai pelaksanaan/praktik dari tempat PKL (DUDI);
-2. nilai laporan PKL;
-3. nilai presentasi/sidang pertanggungjawaban.
+## 5. Model asesmen PKL
 
-Nilai akhir dihitung otomatis dengan rata-rata sederhana:
+### 5.1 Prinsip utama
 
-`Nilai PKL = (Nilai DUDI + Nilai Laporan + Nilai Sidang) / 3`
+Asesmen PKL dilaksanakan berdasarkan TP. Bukti pencapaian dihimpun melalui portofolio/kumpulan hasil peserta didik dari berbagai instrumen asesmen awal, proses, dan akhir. Asesmen mempertimbangkan perkembangan sikap, pengetahuan, dan keterampilan secara komprehensif.
 
-Ketiga komponen menggunakan skala 0–100 dan harus tersedia sebelum nilai akhir dihitung. Formula ini adalah keputusan pengolahan nilai produk/sekolah yang dibahas, bukan formula rata-rata nasional yang diwajibkan pemerintah. Rubrik masing-masing komponen masih harus dirancang.
+**Asesmen akhir bukan rata-rata angka dari beberapa kegiatan.** Panduan PKL 2024 menyebut asesmen akhir sebagai akumulasi kecenderungan dari berbagai instrumen asesmen yang digunakan. Asesmen akhir dapat berupa penilaian instruktur dunia kerja, penyusunan laporan PKL, dan presentasi laporan PKL.
 
-## 7. Keluaran
+Dengan demikian, keputusan produk sebelumnya untuk menghitung `(Nilai DUDI + Nilai Laporan + Nilai Sidang) / 3` dinyatakan **digantikan dan tidak digunakan**.
 
-- Nilai mata pelajaran PKL dan deskripsi pada rapor semester utama.
-- Rapor PKL terperinci yang memuat identitas, tempat/periode, TP, nilai/deskripsi, catatan pembimbing, kehadiran PKL bila digunakan, serta pengesahan sesuai format sekolah.
-- Dokumen pendukung yang relevan dapat diarsipkan.
+### 5.2 Asesmen awal
 
-## 8. Batas MVP
+Digunakan untuk membantu menentukan penempatan PKL dengan memperhatikan kompetensi yang telah dikuasai, minat peserta didik, kesesuaian konsentrasi keahlian, dan pekerjaan yang tersedia.
 
-Tidak diperlukan:
+### 5.3 Asesmen proses
+
+Dilakukan terutama oleh instruktur melalui observasi terhadap indikator TP. Jika indikator belum dikuasai, peserta didik mendapat pendampingan atau arahan. Bukti proses dapat berasal dari jurnal kegiatan, catatan pekerjaan/proyek, observasi, hasil kerja, dan catatan pembimbing.
+
+MVP tidak mewajibkan portal atau jurnal digital siswa. Catatan/jurnal dapat dikelola sekolah secara terpisah; guru memasukkan ringkasan bukti dan hasil yang diperlukan ke aplikasi.
+
+### 5.4 Asesmen akhir
+
+Dilakukan oleh instruktur dan guru mata pelajaran PKL untuk mengukur penguasaan indikator TP. Instrumen dapat mencakup:
+- penilaian/umpan balik instruktur dunia kerja;
+- kualitas dan isi laporan PKL;
+- presentasi serta pertanggungjawaban laporan.
+
+Ketiganya menjadi sumber bukti untuk menilai TP yang relevan. Masing-masing tidak otomatis menjadi satu nilai akhir numerik yang kemudian dirata-ratakan. Sekolah dapat memakai rubrik/checklist atau catatan pendukung untuk menjaga konsistensi, tetapi hasil akhirnya tetap berupa pertimbangan capaian TP berdasarkan keseluruhan bukti.
+
+## 6. Input hasil penilaian pada aplikasi
+
+Mengacu alur e-Rapor SMK 2025.1:
+
+- Guru menginput nilai setiap siswa pada setiap TP dalam rencana/kelompok yang relevan.
+- Setiap nilai TP menggunakan skala 0–100.
+- Setiap TP dilengkapi deskripsi ketercapaian berdasarkan catatan observasi dan bukti asesmen.
+- Catatan proses dari guru pembimbing dan instruktur DUDI ditulis untuk ditampilkan pada kolom catatan Rapor PKL.
+- Rekap ketidakhadiran PKL dicatat secara terpisah: sakit, izin, dan tanpa keterangan.
+- Nilai kosong tetap berarti belum dinilai; tidak dianggap nol.
+- Input skor dapat dilakukan oleh guru pembimbing dan, sebagai fungsi administratif, administrator yang berwenang; semua perubahan oleh administrator harus memiliki jejak audit.
+- Nilai TP tidak boleh otomatis diisi dari rata-rata DUDI/laporan/presentasi. Guru pembimbing menetapkan nilai TP berdasarkan keseluruhan bukti dan kolaborasi dengan instruktur.
+
+Sistem dapat menyediakan ruang catatan/bukti pendukung yang sederhana untuk mencatat sumber penilaian, misalnya observasi instruktur, jurnal/hasil kerja, laporan, dan presentasi. Fitur ini tidak boleh berubah menjadi formula rata-rata instrumen.
+
+## 7. Rapor PKL
+
+Format keluaran mengikuti struktur contoh Rapor PKL pada Panduan PKL 2024 dan alur cetak e-Rapor SMK 2025.1. Rapor PKL sekurang-kurangnya memuat:
+- identitas peserta didik: nama, NISN, kelas, program dan konsentrasi keahlian;
+- tempat PKL serta tanggal mulai dan selesai;
+- nama instruktur dunia kerja dan guru pembimbing;
+- daftar TP dengan skor 0–100 dan deskripsi ketercapaian masing-masing;
+- catatan proses/kinerja peserta didik dari pembimbing dan instruktur;
+- ketidakhadiran selama PKL (sakit, izin, tanpa keterangan);
+- ruang pengesahan/tanda tangan sesuai format sekolah dan ketentuan cetak yang berlaku.
+
+Rapor PKL diterbitkan sebagai dokumen terperinci per siswa. Keluaran ini tidak mensyaratkan satu skor agregat keseluruhan pada lembar Rapor PKL.
+
+## 8. Hubungan dengan rapor semester utama
+
+PKL tetap diperlakukan sebagai mata pelajaran dalam struktur kurikulum. Namun, format contoh Rapor PKL dan panduan e-Rapor yang ditinjau menampilkan skor serta deskripsi per TP, bukan rumus nilai agregat tiga instrumen. Karena kebutuhan nilai ringkasan mata pelajaran PKL pada rapor utama pernah dimasukkan ke rancangan produk, keputusan berikut masih terbuka:
+
+- apakah rapor utama perlu menampilkan satu nilai numerik ringkas PKL selain rincian Rapor PKL;
+- bila diperlukan, bagaimana nilai ringkas tersebut dibentuk dari capaian TP dan bukti asesmen tanpa membuat formula yang bertentangan dengan prinsip asesmen PKL.
+
+Jangan memakai rata-rata tiga instrumen sebagai solusi sementara. Lihat OQ-027.
+
+## 9. Batas MVP
+
+Di luar MVP:
 - portal instruktur DUDI;
 - portal perusahaan;
+- akun siswa khusus PKL;
 - pelacakan GPS;
-- akun siswa PKL;
-- absensi digital kompleks;
-- sistem kerja sama industri yang lengkap.
+- jurnal digital harian kompleks yang diisi siswa;
+- sistem manajemen kerja sama industri secara menyeluruh.
 
-Jurnal harian dapat dikelola sekolah secara terpisah atau sebagai dokumen pendukung. Guru memasukkan hasil yang diperlukan ke aplikasi.
+MVP tetap menyediakan data mitra/instruktur, rencana tempat dan pekerjaan/proyek, kelompok, nilai per TP, deskripsi, catatan, kehadiran, dan Rapor PKL.
 
-## 9. Hal yang belum diputuskan
+## 10. Pertanyaan yang masih terbuka
 
-- Rubrik nilai DUDI/laporan/sidang.
-- Apakah nilai per TP menjadi sumber pembentuk komponen DUDI atau hanya detail Rapor PKL.
-- Cara membentuk deskripsi final PKL.
-- Mekanisme bila satu siswa memiliki beberapa tempat PKL.
-- Detail format PDF Rapor PKL.
+- Detail alur satu siswa dengan beberapa tempat/rencana PKL dan pemetaan capaian TP lintas tempat (OQ-012).
+- Apakah rapor utama menampilkan satu nilai numerik ringkas PKL dan bagaimana pengolahannya (OQ-027).
+- Apakah administrator diberi kewenangan input nilai PKL selain guru pembimbing dan dalam batas apa (OQ-028).
+- Detail format PDF dan konfigurasi tanda tangan yang sesuai kebijakan sekolah (terkait OQ-013/OQ-014).
+
+## 11. Referensi
+
+1. Direktorat Jenderal Pendidikan Vokasi, *Panduan Praktik Kerja Lapangan sebagai Mata Pelajaran dalam Implementasi Kurikulum Merdeka*, Edisi Revisi 2024, terutama Bab III–IV, bagian asesmen PKL, serta Lampiran 4 dan 5: https://kurikulum.kemendikdasmen.go.id/file/1725502167_manage_file.pdf
+2. Direktorat SMK, *Panduan Aplikasi e-Rapor SMK Versi 2025.1*, terutama bagian Mengelola Data PKL dan Input Nilai PKL: https://smk.kemendikdasmen.go.id/storage/publikasi/1776394973_Panduan%20Lengkap%20eRapor%20SMK%2020251.pdf
+3. Portal resmi Direktorat SMK, pembaruan e-Rapor SMK 2025.1, publikasi 17 April 2026. Panduan 2025.1 menyebut administrator dan guru pembimbing yang ditugaskan dapat melakukan input nilai PKL: https://smk.kemendikdasmen.go.id/terbitan/pembaharuan-e-rapor-smk-versi-20251
+4. Permendikbud Nomor 50 Tahun 2020 tentang Praktik Kerja Lapangan bagi Peserta Didik, status Berlaku pada JDIH BPK ketika diperiksa 14 Desember 2026: https://peraturan.bpk.go.id/Details/163849/permendikbud-no-50-tahun-2020
+5. Permendikdasmen Nomor 13 Tahun 2025 tentang perubahan atas Permendikbudristek Nomor 12 Tahun 2024, struktur kurikulum SMK: https://peraturan.bpk.go.id/Details/322506/permendikdasmen-no-13-tahun-2025

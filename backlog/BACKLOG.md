@@ -14,9 +14,9 @@ Status `Done` pada item discovery berarti kebutuhan produk telah dibahas, didoku
 | DISC-002 | Finalisasi penilaian mapel, STS, SAS, formula, deskripsi, dan pembulatan | P0 | Blocked | OQ-002 |
 | DISC-003 | Finalisasi ambang internal dan indikator kenaikan kelas | P0 | Blocked | OQ-003, OQ-004, OQ-005 |
 | DISC-004 | Finalisasi kelulusan, SKL, dan transkrip | P0 | Blocked | OQ-006, OQ-007 |
-| DISC-005 | Finalisasi PKL termasuk rubrik dan hubungan nilai TP | P0 | Blocked | OQ-008, OQ-009 |
-| DISC-006 | Finalisasi kokurikuler dan hak koordinator/fasilitator | P0 | Blocked | OQ-010 |
-| DISC-007 | Finalisasi siklus operasional sekolah dari awal tahun sampai arsip | P0 | In Progress | DISC-002 sampai DISC-006; OQ-015, OQ-016 |
+| DISC-005 | Finalisasi PKL, multi-penempatan, pemetaan nilai ke rapor utama, dan kewenangan input | P0 | In Progress | OQ-012, OQ-027, OQ-028 |
+| DISC-006 | Finalisasi kokurikuler dan hak koordinator/fasilitator | P0 | Done (kebutuhan produk) | — |
+| DISC-007 | Finalisasi siklus operasional sekolah dari awal tahun sampai arsip | P0 | In Progress | DISC-002 sampai DISC-005; OQ-015, OQ-016 |
 | DISC-008 | Finalisasi matriks hak akses dua jenis akun dan penugasan guru | P0 | Done (kebutuhan produk) | — |
 | UX-001 | Finalisasi arah UI/UX, dashboard, visualisasi, dan aksesibilitas | P0 | Done (kebutuhan produk) | — |
 | AUTH-001 | Finalisasi model akun, login, dan hak akses pada tingkat produk | P0 | Done (kebutuhan produk) | DISC-008 |
@@ -29,9 +29,9 @@ Status `Done` pada item discovery berarti kebutuhan produk telah dibahas, didoku
 |---|---|---:|---|
 | OPS-001 | Menetapkan format template Excel, kolom wajib, dan aturan pencocokan data | P1 | In Progress | DATA-001 |
 | OPS-002 | Mendokumentasikan status periode, penguncian, pembukaan kembali, dan arsip | P1 | Done (kebutuhan produk) | DISC-007 |
-| OPS-003 | Finalisasi template rapor, halaman pelengkap, dan PDF gabungan kelas | P1 | Proposed | OQ-013, OQ-014, OQ-015 |
+| OPS-003 | Finalisasi template rapor, halaman pelengkap, dan PDF gabungan kelas | P1 | Proposed | OQ-013, OQ-014, OQ-015, OQ-027 |
 | OPS-004 | Finalisasi rekomendasi backup/restore dan kebutuhan pemulihan | P1 | In Progress | SEC-001, OQ-021, OQ-023 |
-| OPS-005 | Menentukan apakah wizard konfigurasi awal termasuk MVP | P1 | Proposed | OQ-026 |
+| OPS-005 | Wizard konfigurasi awal saat instalasi, dapat dijeda dan dilanjutkan | P1 | Done (kebutuhan produk) | — |
 | SEC-001 | Analisis hak akses, pelindungan data siswa, keamanan akses publik, dan backup | P1 | In Progress | OQ-021 sampai OQ-025 |
 | DATA-001 | Menetapkan aturan identitas unik dan pencocokan impor | P1 | Proposed | OPS-001 |
 | REG-002 | Memeriksa ulang referensi CP, KSP, kokurikuler, PKL, dan transkrip sebelum spesifikasi dibekukan | P1 | Proposed | DISC-001 |

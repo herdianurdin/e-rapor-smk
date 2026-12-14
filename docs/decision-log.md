@@ -9,6 +9,7 @@ Dokumen ini menjadi referensi utama keputusan. Status diperbarui saat pengguna m
 - **Usulan:** rekomendasi yang belum disahkan.
 - **Terbuka:** memerlukan keputusan tambahan.
 - **Di luar MVP:** belum menjadi kebutuhan versi pertama.
+- **Digantikan:** keputusan sebelumnya tidak lagi berlaku; lihat keputusan penggantinya.
 
 ## A. Produk dan distribusi
 
@@ -94,21 +95,25 @@ Dokumen ini menjadi referensi utama keputusan. Status diperbarui saat pengguna m
 | CO-002 | Menggunakan delapan dimensi profil lulusan | Acuan |
 | CO-003 | Data kegiatan dan asesmen disimpan per kegiatan | Disepakati sebagai rancangan |
 | CO-004 | Rapor memuat satu deskripsi gabungan per siswa per semester | Disepakati sebagai rancangan |
-| CO-005 | Pembagian kewenangan koordinator dan fasilitator kokurikuler | Terbuka |
+| CO-005 | Setiap kegiatan/kelompok memiliki satu koordinator; dapat memiliki beberapa fasilitator. Fasilitator mengisi pengamatan/penilaian; koordinator memeriksa, menggabungkan, dan menyelesaikan deskripsi akhir. Koordinator dapat bekerja sendiri bila tidak ada fasilitator. | Disepakati |
 
 ## F. PKL
 
 | ID | Keputusan | Status |
 |---|---|---|
 | PKL-001 | Gunakan istilah Praktik Kerja Lapangan (PKL), bukan Prakerin | Disepakati |
-| PKL-002 | PKL menjadi mata pelajaran dan memiliki Rapor PKL terperinci | Acuan/rancangan |
-| PKL-003 | Untuk SMK program 3 tahun, pengaturan standar kelas XII | Disepakati berdasarkan struktur yang dibahas |
+| PKL-002 | PKL merupakan mata pelajaran intrakurikuler SMK dan memiliki Rapor PKL terperinci | Acuan |
+| PKL-003 | Untuk SMK program 3 tahun, pengaturan standar kelas XII; minimal satu semester/16 minggu efektif sesuai struktur yang berlaku | Disepakati berdasarkan struktur |
 | PKL-004 | Kelas XI bukan pilihan standar; pengecualian memerlukan dasar dan verifikasi | Disepakati sebagai pengaman |
-| PKL-005 | TP PKL dikelola administrator berdasarkan acuan CP/elemen dan penyusunan sekolah-DUDI | Disepakati |
-| PKL-006 | Penilaian akhir mencakup DUDI, laporan PKL, dan presentasi/sidang | Disepakati sebagai rancangan |
-| PKL-007 | Nilai akhir adalah rata-rata otomatis tiga komponen | Disepakati sebagai kebijakan rancangan sekolah |
-| PKL-008 | Instruktur DUDI tidak memerlukan akun aplikasi untuk MVP | Disepakati sebagai batas MVP |
+| PKL-005 | TP/ATP disusun sekolah bersama dunia kerja berdasarkan CP, elemen, kompetensi, dan pekerjaan; administrator memelihara referensinya | Disepakati sebagai kebutuhan produk dan acuan |
+| PKL-006 | Asesmen PKL berbasis TP, menggunakan bukti asesmen awal, proses, dan akhir. Asesmen akhir melibatkan instruktur dan guru pembimbing; penilaian instruktur, laporan, dan presentasi adalah instrumen/bukti asesmen. | Disepakati berdasarkan panduan |
+| PKL-007 | Formula lama rata-rata `(DUDI + laporan + presentasi) / 3` **dibatalkan/digantikan**. Asesmen akhir merupakan akumulasi kecenderungan berbagai instrumen, bukan rata-rata angka kegiatan. | Disepakati; menggantikan keputusan sebelumnya |
+| PKL-008 | Instruktur DUDI tidak memerlukan akun aplikasi untuk MVP; guru memasukkan hasil dan catatan yang diterima dari instruktur | Disepakati sebagai batas MVP |
 | PKL-009 | Portal DUDI, GPS, portal siswa, dan jurnal digital kompleks di luar MVP | Disepakati sebagai batas MVP |
+| PKL-010 | Skor diinput per siswa untuk setiap TP dengan skala 0–100, dilengkapi deskripsi ketercapaian per TP | Acuan e-Rapor SMK 2025.1 |
+| PKL-011 | Rapor PKL memuat identitas, tempat/periode, instruktur/pembimbing, skor dan deskripsi per TP, catatan proses, rekap kehadiran, dan pengesahan | Acuan Panduan PKL 2024/e-Rapor SMK |
+| PKL-012 | Satu siswa dapat menjalani PKL di lebih dari satu tempat bila diperlukan untuk memenuhi lingkup kompetensi; detail pencatatan beberapa rencana/tempat masih terbuka | Acuan Panduan PKL 2024 |
+| PKL-013 | Panduan e-Rapor SMK 2025.1 mengizinkan administrator dan guru pembimbing yang ditugaskan melakukan input nilai PKL; pembagian kewenangan pada produk ini perlu dipastikan, dengan audit untuk perubahan admin | Acuan; perlu keputusan produk (OQ-028) |
 
 ## G. Periode, kenaikan, kelulusan, dan transkrip
 
@@ -161,13 +166,13 @@ Dokumen ini menjadi referensi utama keputusan. Status diperbarui saat pengguna m
 | UI-DEC-007 | Tabel penilaian menyerupai spreadsheet dengan keyboard dan paste Excel tervalidasi | Disepakati |
 | UI-DEC-008 | Dashboard menampilkan notifikasi dan tugas sesuai penugasan | Disepakati |
 
-## J. Pertanyaan tambahan dan status usulan
+## J. Setup awal, autentikasi, dan deployment
 
-| ID | Item | Status |
+| ID | Keputusan | Status |
 |---|---|---|
-| INIT-DEC-001 | Wizard konfigurasi awal untuk akun administrator, identitas sekolah, periode, ambang, impor master, dan pemeriksaan kesiapan | Usulan; menunggu persetujuan |
-| AUTH-DEC-001 | Detail aturan panjang kata sandi, timeout, dan reset ditetapkan pada spesifikasi keamanan berikutnya | Terbuka untuk detail teknis |
-| DEP-DEC-001 | Mode LAN, hosting/VPS, dan tunnel didukung melalui panduan deployment sesuai pilihan sekolah | Disepakati pada level kebutuhan; teknis terbuka |
+| INIT-DEC-001 | Wizard konfigurasi awal menjadi bagian MVP: akun administrator pertama, identitas sekolah, tahun ajaran/semester, ambang internal, impor master, pemeriksaan penugasan, dan checklist kesiapan. Dapat dihentikan dan dilanjutkan kembali. | Disepakati |
+| AUTH-DEC-001 | Detail panjang kata sandi, pembatasan login gagal, timeout, dan mekanisme reset dijabarkan pada spesifikasi keamanan berikutnya | Terbuka untuk detail produk/teknis |
+| DEP-DEC-001 | Mode LAN, hosting/VPS, dan tunnel didukung sebagai pilihan deployment; aplikasi tetap dapat diakses via LAN tanpa tunnel/internet | Disepakati pada level kebutuhan; teknis terbuka |
 
 ## K. Lisensi dan repository
 
@@ -175,8 +180,8 @@ Dokumen ini menjadi referensi utama keputusan. Status diperbarui saat pengguna m
 |---|---|---|
 | LIC-001 | Penggunaan, perubahan, publikasi, distribusi, dan publikasi ulang memerlukan izin tertulis sebelumnya | Disepakati |
 | LIC-002 | Lisensi khusus bukan lisensi open-source | Disepakati |
-| LIC-003 | Repository GitHub harus Private selama izin tertulis wajib dipertahankan | Rekomendasi berdasarkan ketentuan GitHub; verifikasi visibilitas repository secara manual |
+| LIC-003 | Repository GitHub sebaiknya Private selama izin tertulis wajib dipertahankan | Rekomendasi berdasarkan ketentuan GitHub; visibilitas harus diperiksa manual |
 
 ## L. Catatan keputusan yang masih terbuka
 
-Lihat `OPEN-QUESTIONS.md`. Jangan mengubah status usulan/terbuka menjadi disepakati tanpa konfirmasi eksplisit.
+Lihat `OPEN-QUESTIONS.md`. Jangan mengubah status usulan/terbuka menjadi disepakati tanpa konfirmasi eksplisit. Keputusan yang ditandai digantikan tidak boleh digunakan kembali tanpa keputusan baru.

@@ -1,6 +1,6 @@
 # Akses, Deployment, dan Instalasi Awal
 
-**Status:** kebutuhan akses produk disepakati; cara teknis pemasangan belum dirancang.
+**Status:** kebutuhan akses produk dan wizard konfigurasi awal disepakati; cara teknis pemasangan belum dirancang.
 
 ## 1. Prinsip distribusi
 
@@ -35,15 +35,18 @@ Cloudflare Tunnel bukan autentikasi aplikasi dan tidak menggantikan login, hak a
 
 ## 4. Instalasi dan konfigurasi awal
 
-Rekomendasi awal adalah wizard konfigurasi pertama yang membantu administrator:
+**Wizard konfigurasi awal merupakan bagian dari MVP.** Wizard membantu administrator menyiapkan instalasi pertama dan boleh dihentikan lalu dilanjutkan kembali. Wizard bukan pengganti pengaturan lanjutan yang tetap tersedia dari menu administrator.
+
+Tahapan awal yang direncanakan:
 1. membuat akun administrator pertama;
 2. mengisi identitas sekolah;
 3. membuat tahun ajaran dan semester awal;
 4. mengatur nilai ambang internal semester 1–6;
-5. mengimpor guru, siswa, rombel, mapel, dan penempatan;
-6. memeriksa kesiapan sebelum aplikasi digunakan.
+5. mengimpor data guru, siswa, rombel, mata pelajaran, dan penempatan;
+6. memeriksa penugasan guru dan wali kelas;
+7. menampilkan checklist kesiapan sebelum semester diaktifkan.
 
-**Status wizard:** masih berupa usulan, belum disetujui sebagai kebutuhan MVP. Keputusan final dicatat pada `OPEN-QUESTIONS.md`.
+Administrator dapat menyimpan progres dan melanjutkan setup kemudian. Sistem perlu menunjukkan tahapan yang belum selesai serta dampaknya terhadap aktivasi semester.
 
 ## 5. Batas dokumen ini
 

@@ -1,24 +1,32 @@
-# OPS-005 — Keputusan Wizard Konfigurasi Awal
+# OPS-005 — Wizard Konfigurasi Awal
 
 - **Prioritas:** P1
-- **Status:** Proposed
-- **Pertanyaan terkait:** OQ-026
+- **Status:** Done (kebutuhan produk)
+- **Tanggal keputusan:** 14 Desember 2026
+- **Pertanyaan terkait:** OQ-026 (ditutup)
 
 ## Tujuan
 
-Menilai apakah instalasi pertama perlu menyediakan wizard agar sekolah dapat menyiapkan konfigurasi tanpa mengedit file atau kode manual.
+Membantu administrator menyiapkan instalasi e-Rapor SMK pertama kali tanpa harus mengedit file atau kode secara manual.
 
-## Usulan alur
+## Keputusan yang disepakati
+
+Wizard konfigurasi awal termasuk MVP sebagai alur setup saat pertama kali aplikasi dipasang. Wizard boleh dihentikan dan dilanjutkan kembali. Pengaturan lanjutan tetap tersedia dari menu administrator.
+
+## Alur minimum
 
 1. Membuat akun administrator pertama.
 2. Mengisi identitas sekolah.
 3. Menetapkan tahun ajaran dan semester awal.
 4. Mengisi ambang nilai internal semester 1–6.
 5. Mengimpor guru, siswa, rombel, mata pelajaran, dan penempatan.
-6. Memeriksa kesiapan sebelum aplikasi digunakan.
+6. Memeriksa penugasan guru dan wali kelas.
+7. Menampilkan checklist kesiapan sebelum semester diaktifkan.
 
 ## Kriteria selesai
 
-- Pemilik produk memutuskan wizard termasuk MVP atau menjadi panduan manual.
-- Bila disetujui, cakupan alur dan kemungkinan melewati langkah tertentu didokumentasikan.
-- Belum ada rancangan teknis wizard sebelum keputusan produk dibuat.
+- Keputusan wizard sebagai kebutuhan MVP dicatat.
+- Wizard dapat dijeda dan dilanjutkan kembali dicatat sebagai kebutuhan produk.
+- Ketergantungan teknis, desain layar, serta mekanisme penyimpanan progres ditunda ke tahap desain sistem.
+
+**Catatan:** `Done` berarti keputusan kebutuhan produk telah disepakati; bukan implementasi atau pengujian teknis.

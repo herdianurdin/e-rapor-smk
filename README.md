@@ -1,7 +1,7 @@
 # Rancangan e-Rapor SMK
 
 > **Status proyek:** Product Discovery & Requirements — kebutuhan produk sedang dituntaskan  
-> **Versi dokumen:** 0.2.0  
+> **Versi dokumen:** 0.2.1  
 > **Tanggal pembaruan:** 14 Desember 2026  
 > **Kurikulum sasaran:** Kurikulum Merdeka  
 > **Status implementasi:** belum dimulai
@@ -37,10 +37,13 @@ Login menggunakan username; email bersifat opsional. MFA tidak menjadi kebutuhan
 
 - Data master sekolah, guru, siswa, program/konsentrasi, rombel, mata pelajaran, dan penugasan.
 - Impor Excel khusus data master dan penempatan; impor nilai historis tidak termasuk MVP.
+- Wizard konfigurasi awal saat instalasi untuk membantu administrator menyiapkan sekolah; wizard dapat dihentikan dan dilanjutkan kembali.
 - Pengelolaan tahun ajaran dan semester dengan status Persiapan, Aktif, dan Ditutup; hanya satu semester Aktif pada satu waktu.
 - Penilaian mata pelajaran berbasis TP, STS opsional, SAS, formula nilai rapor, dan deskripsi capaian yang dapat diedit.
 - Pengisian nilai berbentuk tabel seperti spreadsheet serta dukungan salin-tempel dari Excel dengan validasi.
 - Modul wali kelas, ekstrakurikuler, kokurikuler, dan PKL.
+- Asesmen PKL berbasis TP dengan skor dan deskripsi per TP; instrumen DUDI, laporan, dan presentasi menjadi bukti asesmen, bukan tiga angka yang dirata-ratakan.
+- Rapor PKL terperinci, catatan pembimbing/instruktur, dan rekap kehadiran.
 - Penerbitan rapor, koreksi berversi, PDF per siswa, dan kebutuhan PDF gabungan kelas yang masih perlu dipastikan.
 - Kenaikan kelas, kelulusan, SKL, transkrip, dan alumni dengan keputusan akhir oleh sekolah.
 - Audit log, notifikasi dalam aplikasi, dashboard berbasis tugas, serta rekomendasi backup/restore.
@@ -54,7 +57,7 @@ Clean Minimal dengan sentuhan Soft & Friendly. Dashboard berbeda sesuai peran, b
 
 Belum ada keputusan final tentang arsitektur sistem, skema/database, framework, bahasa pemrograman, API, mekanisme autentikasi teknis, desain deployment terperinci, atau skills/instruksi AI agent. Dokumen saat ini menjelaskan kebutuhan produk dan batas perilaku yang diharapkan, bukan cara teknis membangunnya.
 
-Wizard konfigurasi awal saat instalasi masih berupa rekomendasi dan menunggu keputusan. Detail kebijakan kata sandi, timeout sesi, retensi audit log, serta sejumlah aturan transkrip/PKL juga masih terbuka.
+Pertanyaan PKL yang masih terbuka adalah pengelolaan beberapa tempat PKL bagi satu siswa serta cara menentukan apakah perlu nilai numerik ringkas PKL pada rapor semester utama dan bagaimana pemetaannya. Lihat `docs/OPEN-QUESTIONS.md`.
 
 ## Struktur repository
 

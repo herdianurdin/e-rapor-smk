@@ -31,16 +31,17 @@
 
 | Referensi | Relevansi | Tautan |
 |---|---|---|
-| Panduan Praktik Kerja Lapangan sebagai Mata Pelajaran dalam Implementasi Kurikulum Merdeka, Edisi Revisi 2024 | Kedudukan PKL, perencanaan, pelaksanaan, pembimbing, asesmen, pelaporan | [Panduan PKL 2024](https://kurikulum.kemendikdasmen.go.id/file/1725502167_manage_file.pdf) |
-| Permendikdasmen No. 13 Tahun 2025 | Struktur alokasi PKL pada SMK | [JDIH BPK](https://peraturan.bpk.go.id/Details/322506/permendikdasmen-no-13-tahun-2025) |
+| Permendikbud No. 50 Tahun 2020 tentang Praktik Kerja Lapangan bagi Peserta Didik | Dasar pengaturan PKL. Status tercatat **Berlaku** pada JDIH BPK ketika diperiksa 14 Desember 2026. | [JDIH BPK — Permendikbud 50/2020](https://peraturan.bpk.go.id/Details/163849/permendikbud-no-50-tahun-2020) |
+| Panduan Praktik Kerja Lapangan sebagai Mata Pelajaran dalam Implementasi Kurikulum Merdeka, Edisi Revisi 2024 | Kedudukan PKL, perencanaan sekolah bersama dunia kerja, peran instruktur/guru, asesmen awal-proses-akhir, penilaian berbasis TP, contoh lembar observasi dan daftar nilai per TP. Menjelaskan bahwa asesmen akhir bukan rata-rata nilai dari beberapa kegiatan. | [Panduan PKL 2024](https://kurikulum.kemendikdasmen.go.id/file/1725502167_manage_file.pdf) |
+| Permendikdasmen No. 13 Tahun 2025 | Struktur alokasi PKL pada SMK; untuk program tiga tahun, struktur kelas XII memuat PKL paling sedikit satu semester/16 minggu efektif. | [JDIH BPK](https://peraturan.bpk.go.id/Details/322506/permendikdasmen-no-13-tahun-2025) |
 
 ## 5. e-Rapor SMK resmi sebagai referensi pembanding
 
 | Referensi | Relevansi | Tautan |
 |---|---|---|
-| Portal e-Rapor SMK Direktorat SMK | Gambaran resmi aplikasi, panduan, dan fungsi | [Portal e-Rapor SMK](https://smk.kemendikdasmen.go.id/p/e-rapor-smk) |
-| Pembaruan e-Rapor SMK 2025.1, publikasi 17 April 2026 | Pembaruan fitur, proses administrator, PKL, rapor, backup/restore | [Pembaruan 2025.1](https://smk.kemendikdasmen.go.id/terbitan/pembaharuan-e-rapor-smk-versi-20251) |
-| Panduan e-Rapor SMK 2025.1 | Referensi alur admin, guru, wali kelas, PKL, kokurikuler, pencetakan | [Unduh panduan PDF](https://smk.kemendikdasmen.go.id/storage/publikasi/1776394973_Panduan%20Lengkap%20eRapor%20SMK%2020251.pdf) · [Halaman pembaruan resmi](https://smk.kemendikdasmen.go.id/terbitan/pembaharuan-e-rapor-smk-versi-20251) |
+| Portal e-Rapor SMK Direktorat SMK | Informasi resmi aplikasi, panduan, FAQ, dan fungsi | [Portal e-Rapor SMK](https://smk.kemendikdasmen.go.id/p/e-rapor-smk) |
+| Pembaruan e-Rapor SMK 2025.1, publikasi 17 April 2026 | Perubahan fitur, proses administrator, PKL, cetak Rapor PKL, dan backup/restore. Halaman resmi yang diperiksa menautkan panduan versi 2025.1. | [Pembaruan 2025.1](https://smk.kemendikdasmen.go.id/terbitan/pembaharuan-e-rapor-smk-versi-20251) |
+| Panduan e-Rapor SMK 2025.1 | Referensi alur admin dan guru untuk input TP PKL, kelompok, rencana per tempat/pekerjaan, input skor 0–100 per TP, deskripsi per TP, catatan pembimbing/instruktur, kehadiran, import nilai, dan cetak Rapor PKL. | [Unduh panduan PDF](https://smk.kemendikdasmen.go.id/storage/publikasi/1776394973_Panduan%20Lengkap%20eRapor%20SMK%2020251.pdf) · [Halaman pembaruan resmi](https://smk.kemendikdasmen.go.id/terbitan/pembaharuan-e-rapor-smk-versi-20251) |
 
 ## 6. Transkrip, SKL, dan pelindungan data
 
@@ -63,5 +64,6 @@
 - Menyebut ambang angka internal sekolah sebagai KKM nasional Kurikulum Merdeka.
 - Menganggap satu formula nilai rapor berlaku wajib secara nasional.
 - Menganggap nilai harian/STS/SAS sebagai komponen yang formatnya diwajibkan seragam untuk semua sekolah.
+- Menganggap asesmen akhir PKL harus dihitung dengan rata-rata angka instrumen DUDI, laporan, dan presentasi. Panduan PKL 2024 menjelaskan asesmen akhir sebagai akumulasi kecenderungan berbagai instrumen asesmen.
 - Menganggap aplikasi mandiri ini menggantikan Dapodik atau sistem pelaporan resmi.
 - Menganggap aplikasi dapat menerbitkan ijazah nasional.
