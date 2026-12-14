@@ -2,7 +2,7 @@
 
 - **Prioritas:** P0
 - **Status:** In Progress
-- **Pertanyaan terbuka:** OQ-012, OQ-027, OQ-028
+- **Pertanyaan terbuka:** OQ-012
 
 ## Tujuan
 
@@ -22,13 +22,14 @@ Menyelesaikan kebutuhan perencanaan, kelompok, asesmen berbasis TP, keluaran Rap
 - Nilai dicatat untuk setiap siswa pada setiap TP dengan skala 0–100 dan deskripsi ketercapaian.
 - Catatan proses pembimbing/instruktur dan rekap ketidakhadiran sakit/izin/tanpa keterangan ditampilkan pada Rapor PKL.
 - Instruktur DUDI tidak memerlukan akun aplikasi pada MVP; guru memasukkan hasil dari instruktur.
-- Hasil PKL tampil dalam Rapor PKL terperinci. Kebutuhan satu nilai numerik ringkas PKL pada rapor utama dan cara pembentukannya masih perlu diputuskan.
+- Rapor utama menampilkan satu nilai numerik ringkas PKL (0–100) dan deskripsi singkat, ditetapkan secara holistik oleh guru pembimbing berdasarkan capaian TP dan keseluruhan bukti asesmen; tidak dihitung dengan rata-rata otomatis.
+- Administrator boleh membantu input skor/deskripsi PKL, tetapi guru pembimbing bertanggung jawab memeriksa bukti, memvalidasi hasil, dan menyelesaikan penilaian. Perubahan administrator dicatat di audit log.
 
 ## Kriteria selesai
 
 - Penanganan satu siswa dengan beberapa tempat/rencana PKL diputuskan.
-- Hubungan skor per TP dengan tampilan/nilai PKL pada rapor semester utama diputuskan tanpa mengarang formula.
-- Batas kewenangan administrator dan guru pembimbing untuk input nilai PKL diputuskan.
+- Hubungan capaian TP dan nilai ringkasan rapor utama tetap dapat ditelusuri ke bukti asesmen dan konsisten dengan Rapor PKL.
+- Batas kewenangan administrator dan guru pembimbing untuk input, validasi, finalisasi, dan koreksi nilai PKL diterapkan konsisten.
 - Field dan format Rapor PKL disepakati berdasarkan Panduan PKL 2024 dan e-Rapor SMK 2025.1.
 - Peran administrator, guru pembimbing, dan instruktur DUDI konsisten pada seluruh dokumen.
 - Dokumen PKL, decision log, open questions, product scope, dan referensi regulasi selaras.

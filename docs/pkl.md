@@ -6,7 +6,7 @@
 
 Gunakan istilah resmi **Praktik Kerja Lapangan (PKL)** pada menu, dokumentasi, dan dokumen aplikasi. PKL merupakan mata pelajaran intrakurikuler SMK. Modul PKL menyediakan pengelolaan kegiatan, asesmen berbasis Tujuan Pembelajaran (TP), serta dokumen Rapor PKL terperinci.
 
-Rapor PKL terperinci harus dibedakan dari rapor semester utama. Rapor PKL menampilkan capaian per TP. Kebutuhan satu nilai ringkasan mata pelajaran PKL pada rapor utama pernah disepakati sebagai kebutuhan produk, tetapi cara penurunan/pemetaan nilainya belum ditetapkan. Jangan membuat rumus otomatis sebelum pertanyaan OQ-027 diputuskan.
+Rapor PKL terperinci harus dibedakan dari rapor semester utama. Rapor PKL menampilkan capaian per TP. Rapor semester utama menampilkan satu nilai numerik ringkas PKL (skala 0–100) beserta deskripsi ringkas. Nilai ringkasan ditetapkan secara holistik oleh guru pembimbing berdasarkan keseluruhan capaian TP dan bukti asesmen awal, proses, dan akhir. Sistem tidak menghitungnya melalui rata-rata TP atau rata-rata instrumen secara otomatis. Rapor PKL terperinci tetap menjadi tempat melihat skor dan deskripsi setiap TP.
 
 ## 2. Penempatan standar
 
@@ -49,7 +49,7 @@ Administrator mengelola:
 - pemantauan kelengkapan perencanaan, penilaian, dan Rapor PKL;
 - input nilai PKL sebagai fungsi administratif bila diperlukan, dengan pencatatan audit.
 
-Panduan e-Rapor SMK 2025.1 memperbolehkan administrator maupun guru yang ditugaskan sebagai pembimbing untuk melakukan input nilai PKL. Dalam rancangan produk ini, guru pembimbing tetap menjadi penanggung jawab pertimbangan pedagogis atas capaian TP; administrator dapat membantu proses input sesuai kewenangannya. Setiap perubahan nilai oleh administrator harus tercatat pada audit log. Rincian hak akses ini masih perlu diputuskan (OQ-028).
+Panduan e-Rapor SMK 2025.1 memperbolehkan administrator maupun guru yang ditugaskan sebagai pembimbing untuk melakukan input nilai PKL. Dalam rancangan produk ini, administrator boleh membantu memasukkan skor/deskripsi berdasarkan hasil asesmen yang tersedia. Guru pembimbing tetap bertanggung jawab atas pemeriksaan bukti, pertimbangan pedagogis, validasi akhir, dan penyelesaian penilaian. Setiap perubahan nilai oleh administrator harus tercatat pada audit log, termasuk pengguna, waktu, data sebelum/sesudah, dan alasan perubahan. Nilai yang sudah difinalisasi tidak boleh diubah langsung; koreksi mengikuti prosedur revisi yang tercatat.
 
 ### Guru pembimbing PKL
 
@@ -127,12 +127,15 @@ Rapor PKL diterbitkan sebagai dokumen terperinci per siswa. Keluaran ini tidak m
 
 ## 8. Hubungan dengan rapor semester utama
 
-PKL tetap diperlakukan sebagai mata pelajaran dalam struktur kurikulum. Namun, format contoh Rapor PKL dan panduan e-Rapor yang ditinjau menampilkan skor serta deskripsi per TP, bukan rumus nilai agregat tiga instrumen. Karena kebutuhan nilai ringkasan mata pelajaran PKL pada rapor utama pernah dimasukkan ke rancangan produk, keputusan berikut masih terbuka:
+PKL tetap diperlakukan sebagai mata pelajaran dalam struktur kurikulum.
 
-- apakah rapor utama perlu menampilkan satu nilai numerik ringkas PKL selain rincian Rapor PKL;
-- bila diperlukan, bagaimana nilai ringkas tersebut dibentuk dari capaian TP dan bukti asesmen tanpa membuat formula yang bertentangan dengan prinsip asesmen PKL.
+- Rapor semester utama menampilkan satu nilai numerik ringkas PKL pada skala 0–100 beserta deskripsi capaian yang ringkas.
+- Guru pembimbing menetapkan nilai ringkasan tersebut secara holistik berdasarkan keseluruhan capaian TP dan bukti asesmen awal, proses, serta akhir.
+- Sistem tidak menghitung nilai ringkasan melalui rata-rata TP maupun rata-rata DUDI/laporan/presentasi.
+- Rapor PKL terperinci tetap menampilkan skor dan deskripsi setiap TP, catatan proses, serta rekap kehadiran.
+- Nilai ringkasan pada rapor utama dan rincian per TP pada Rapor PKL harus konsisten dan dapat ditelusuri ke bukti asesmen.
 
-Jangan memakai rata-rata tiga instrumen sebagai solusi sementara. Lihat OQ-027.
+Penetapan holistik oleh guru pembimbing merupakan kebijakan pengolahan hasil pada rancangan produk/sekolah; jangan menyatakannya sebagai formula nasional yang diwajibkan. Sekolah perlu memastikan penerapannya sesuai kebijakan penilaian dan format rapor yang berlaku.
 
 ## 9. Batas MVP
 
@@ -149,8 +152,6 @@ MVP tetap menyediakan data mitra/instruktur, rencana tempat dan pekerjaan/proyek
 ## 10. Pertanyaan yang masih terbuka
 
 - Detail alur satu siswa dengan beberapa tempat/rencana PKL dan pemetaan capaian TP lintas tempat (OQ-012).
-- Apakah rapor utama menampilkan satu nilai numerik ringkas PKL dan bagaimana pengolahannya (OQ-027).
-- Apakah administrator diberi kewenangan input nilai PKL selain guru pembimbing dan dalam batas apa (OQ-028).
 - Detail format PDF dan konfigurasi tanda tangan yang sesuai kebijakan sekolah (terkait OQ-013/OQ-014).
 
 ## 11. Referensi

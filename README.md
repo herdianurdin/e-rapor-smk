@@ -1,7 +1,7 @@
 # Rancangan e-Rapor SMK
 
 > **Status proyek:** Product Discovery & Requirements — kebutuhan produk sedang dituntaskan  
-> **Versi dokumen:** 0.2.1  
+> **Versi dokumen:** 0.2.2
 > **Tanggal pembaruan:** 14 Desember 2026  
 > **Kurikulum sasaran:** Kurikulum Merdeka  
 > **Status implementasi:** belum dimulai
@@ -43,6 +43,8 @@ Login menggunakan username; email bersifat opsional. MFA tidak menjadi kebutuhan
 - Pengisian nilai berbentuk tabel seperti spreadsheet serta dukungan salin-tempel dari Excel dengan validasi.
 - Modul wali kelas, ekstrakurikuler, kokurikuler, dan PKL.
 - Asesmen PKL berbasis TP dengan skor dan deskripsi per TP; instrumen DUDI, laporan, dan presentasi menjadi bukti asesmen, bukan tiga angka yang dirata-ratakan.
+- Rapor utama menampilkan nilai ringkasan PKL yang ditetapkan secara holistik oleh guru pembimbing tanpa rata-rata otomatis; Rapor PKL terperinci menampilkan capaian per TP.
+- Administrator boleh membantu input nilai PKL, sedangkan guru pembimbing memvalidasi dan menyelesaikan penilaian; perubahan administrator dicatat dalam audit log.
 - Rapor PKL terperinci, catatan pembimbing/instruktur, dan rekap kehadiran.
 - Penerbitan rapor, koreksi berversi, PDF per siswa, dan kebutuhan PDF gabungan kelas yang masih perlu dipastikan.
 - Kenaikan kelas, kelulusan, SKL, transkrip, dan alumni dengan keputusan akhir oleh sekolah.
@@ -57,7 +59,7 @@ Clean Minimal dengan sentuhan Soft & Friendly. Dashboard berbeda sesuai peran, b
 
 Belum ada keputusan final tentang arsitektur sistem, skema/database, framework, bahasa pemrograman, API, mekanisme autentikasi teknis, desain deployment terperinci, atau skills/instruksi AI agent. Dokumen saat ini menjelaskan kebutuhan produk dan batas perilaku yang diharapkan, bukan cara teknis membangunnya.
 
-Pertanyaan PKL yang masih terbuka adalah pengelolaan beberapa tempat PKL bagi satu siswa serta cara menentukan apakah perlu nilai numerik ringkas PKL pada rapor semester utama dan bagaimana pemetaannya. Lihat `docs/OPEN-QUESTIONS.md`.
+Pertanyaan PKL yang masih terbuka terutama terkait alur pencatatan beberapa tempat/rencana PKL bagi satu siswa dan pemetaan bukti capaian TP lintas tempat. Keputusan nilai ringkasan PKL pada rapor utama serta kewenangan input administrator sudah ditetapkan. Lihat `docs/OPEN-QUESTIONS.md`.
 
 ## Struktur repository
 

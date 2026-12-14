@@ -113,7 +113,9 @@ Dokumen ini menjadi referensi utama keputusan. Status diperbarui saat pengguna m
 | PKL-010 | Skor diinput per siswa untuk setiap TP dengan skala 0–100, dilengkapi deskripsi ketercapaian per TP | Acuan e-Rapor SMK 2025.1 |
 | PKL-011 | Rapor PKL memuat identitas, tempat/periode, instruktur/pembimbing, skor dan deskripsi per TP, catatan proses, rekap kehadiran, dan pengesahan | Acuan Panduan PKL 2024/e-Rapor SMK |
 | PKL-012 | Satu siswa dapat menjalani PKL di lebih dari satu tempat bila diperlukan untuk memenuhi lingkup kompetensi; detail pencatatan beberapa rencana/tempat masih terbuka | Acuan Panduan PKL 2024 |
-| PKL-013 | Panduan e-Rapor SMK 2025.1 mengizinkan administrator dan guru pembimbing yang ditugaskan melakukan input nilai PKL; pembagian kewenangan pada produk ini perlu dipastikan, dengan audit untuk perubahan admin | Acuan; perlu keputusan produk (OQ-028) |
+| PKL-013 | Panduan e-Rapor SMK 2025.1 mengizinkan administrator dan guru pembimbing yang ditugaskan melakukan input nilai PKL | Acuan panduan |
+| PKL-014 | Rapor utama menampilkan satu nilai numerik ringkas PKL (0–100) dan deskripsi singkat; guru pembimbing menetapkannya secara holistik berdasarkan capaian TP dan keseluruhan bukti asesmen, tanpa rata-rata otomatis | Disepakati sebagai kebijakan rancangan produk/sekolah; bukan formula nasional |
+| PKL-015 | Administrator boleh membantu input skor/deskripsi PKL; guru pembimbing tetap bertanggung jawab atas pemeriksaan bukti, pertimbangan pedagogis, validasi akhir, dan penyelesaian penilaian. Perubahan oleh administrator wajib tercatat pada audit log; koreksi setelah final melalui prosedur revisi | Disepakati |
 
 ## G. Periode, kenaikan, kelulusan, dan transkrip
 

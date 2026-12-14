@@ -12,8 +12,7 @@ Dokumen ini hanya memuat hal yang benar-benar belum diputuskan atau memerlukan v
 | OQ-005 | Apa syarat, proses tindak lanjut, dan konsekuensi status “naik bersyarat” menurut kebijakan sekolah? | Keputusan kenaikan kelas |
 | OQ-006 | Bagaimana rumus nilai transkrip untuk setiap mapel jika terdapat beberapa nilai semester? | Validitas transkrip |
 | OQ-007 | Bagaimana format transkrip resmi yang berlaku diterapkan untuk SMK dan kurikulum sasaran? | Dokumen kelulusan |
-| OQ-027 | Apakah rapor utama perlu menampilkan satu nilai numerik ringkas untuk mata pelajaran PKL selain skor/deskripsi per TP pada Rapor PKL? Jika perlu, bagaimana nilai ringkas itu dibentuk tanpa membuat rata-rata instrumen yang tidak sesuai panduan? | Konsistensi nilai PKL pada rapor utama dan Rapor PKL |
-| OQ-028 | Apakah administrator diberi kewenangan input nilai PKL selain guru pembimbing, dan apa batasnya? Panduan e-Rapor SMK 2025.1 memperbolehkan keduanya menginput. | Matriks hak akses, tanggung jawab penilaian, dan audit perubahan nilai PKL |
+
 
 ## Prioritas menengah
 
@@ -60,7 +59,8 @@ Dokumen ini hanya memuat hal yang benar-benar belum diputuskan atau memerlukan v
 - PKL standar kelas XII untuk SMK tiga tahun; asesmen PKL berbasis TP.
 - Penilaian instruktur DUDI, laporan, dan presentasi menjadi bukti/instrumen asesmen, bukan tiga angka yang dirata-ratakan.
 - Nilai PKL dicatat per TP dengan skala 0–100 dan deskripsi; Rapor PKL juga mencakup catatan dan kehadiran.
-- Instruktur DUDI tidak memiliki akun pada MVP; guru pembimbing memasukkan informasi asesmen dari instruktur. Kewenangan input administratif oleh administrator masih perlu diputuskan (OQ-028).
+- Instruktur DUDI tidak memiliki akun pada MVP; guru pembimbing memasukkan informasi asesmen dari instruktur. Administrator boleh membantu input skor/deskripsi PKL, sedangkan guru pembimbing memvalidasi dan menyelesaikan penilaian; perubahan administrator tercatat dalam audit log.
+- Rapor utama menampilkan satu nilai ringkasan PKL yang ditetapkan secara holistik oleh guru pembimbing tanpa perhitungan rata-rata otomatis; Rapor PKL tetap memuat skor dan deskripsi per TP.
 - Penerbitan rapor dapat dilakukan administrator dan wali kelas sesuai cakupan.
 - KHS sementara dikeluarkan dari MVP.
 - Kokurikuler memiliki satu koordinator penanggung jawab dan dapat memiliki beberapa fasilitator; koordinator memeriksa/menggabungkan hasil.
@@ -78,6 +78,8 @@ Dokumen ini hanya memuat hal yang benar-benar belum diputuskan atau memerlukan v
 | OQ-019 | Ditutup sebagai rekomendasi | Disarankan backup harian otomatis bila server mendukung, serta backup manual kapan saja dan sebelum pembaruan/perubahan besar. Bukan jadwal wajib untuk setiap sekolah. |
 | OQ-020 | Ditutup sebagai rekomendasi | Disarankan satu salinan di luar server, enkripsi, pemeriksaan integritas, dan uji restore berkala. Retensi awal 7 harian, 4 mingguan, 3 bulanan hanya titik awal yang dapat disesuaikan. |
 | OQ-026 | Ditutup | Wizard konfigurasi awal disetujui sebagai kebutuhan MVP; proses dapat dihentikan dan dilanjutkan kembali. |
+| OQ-027 | Ditutup | Rapor utama menampilkan satu nilai ringkasan PKL (0–100) dan deskripsi singkat yang ditetapkan secara holistik oleh guru pembimbing berdasarkan capaian TP serta bukti asesmen. Tidak ada rata-rata otomatis TP atau instrumen. Rapor PKL terperinci tetap menampilkan nilai/deskripsi per TP. Ini kebijakan rancangan produk/sekolah, bukan formula nasional. |
+| OQ-028 | Ditutup | Administrator boleh membantu input skor/deskripsi PKL. Guru pembimbing tetap bertanggung jawab atas pemeriksaan bukti, pertimbangan pedagogis, validasi akhir, dan penyelesaian penilaian. Perubahan administrator wajib tercatat dalam audit log; koreksi setelah final melalui prosedur revisi. |
 
 ## Catatan acuan untuk pertanyaan yang tersisa
 

@@ -33,7 +33,7 @@ Cover, urutan halaman, tata letak, dan elemen tambahan merupakan rancangan penya
 
 PKL merupakan mata pelajaran pada struktur SMK dan memiliki **Rapor PKL terperinci**. Rapor PKL memuat skor dan deskripsi per TP, catatan pembimbing/instruktur, serta kehadiran selama PKL, mengikuti acuan Panduan PKL 2024 dan pola e-Rapor SMK 2025.1.
 
-Kebutuhan satu nilai numerik ringkas PKL pada tabel mata pelajaran rapor semester utama pernah dimasukkan dalam rancangan produk. Namun, sumber resmi yang ditinjau menampilkan Rapor PKL berbasis skor per TP dan tidak menjadi dasar untuk mengarang formula rata-rata DUDI, laporan, dan presentasi. Perlu keputusan terpisah apakah nilai ringkas tersebut dibutuhkan serta bagaimana pemetaannya (OQ-027). Sampai diputuskan, jangan membuat perhitungan agregat otomatis.
+Rapor semester utama juga menampilkan satu nilai numerik ringkas PKL pada skala 0–100 dan deskripsi ringkas. Guru pembimbing menetapkan nilai ringkasan secara holistik berdasarkan keseluruhan capaian TP serta bukti asesmen awal, proses, dan akhir. Sistem tidak menghitung nilai ringkasan menggunakan rata-rata TP atau rata-rata instrumen DUDI/laporan/presentasi. Nilai ringkasan merupakan kebijakan pengolahan hasil pada rancangan produk/sekolah, bukan formula nasional yang diwajibkan. Rincian skor dan deskripsi per TP tetap tersedia pada Rapor PKL terperinci.
 
 ## 3. Pengaturan administrator
 

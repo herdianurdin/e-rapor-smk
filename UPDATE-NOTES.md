@@ -47,3 +47,14 @@ Paket tidak mengubah GitHub secara langsung, tidak mengandung LICENSE baru, dan 
 ## Commit yang disarankan
 
 `docs: align PKL assessment with official guidance`
+
+## Pembaruan keputusan PKL v0.2.2
+
+**Tanggal:** 14 Desember 2026
+
+Pembaruan ini menyelesaikan dua keputusan produk PKL yang sebelumnya masih terbuka:
+
+1. **OQ-027 ditutup.** Rapor semester utama menampilkan satu nilai ringkasan PKL (skala 0 sampai 100) dan deskripsi singkat. Guru pembimbing menetapkannya secara holistik berdasarkan capaian TP serta keseluruhan bukti asesmen awal, proses, dan akhir. Sistem tidak menghitung rata-rata TP atau rata-rata instrumen secara otomatis. Ini merupakan kebijakan rancangan produk/sekolah, bukan formula nasional.
+2. **OQ-028 ditutup.** Administrator boleh membantu input skor/deskripsi PKL. Guru pembimbing tetap bertanggung jawab memeriksa bukti, melakukan pertimbangan pedagogis, memvalidasi, dan memfinalisasi penilaian. Perubahan oleh administrator wajib dicatat dalam audit log; koreksi setelah final dilakukan melalui prosedur revisi yang tercatat.
+
+Keputusan didokumentasikan pada `docs/pkl.md`, `docs/report-card.md`, `docs/decision-log.md`, `docs/OPEN-QUESTIONS.md`, dan `docs/product-scope.md`. Backlog `DISC-005` tetap In Progress karena alur beberapa tempat PKL untuk satu siswa (OQ-012) masih perlu diselesaikan.

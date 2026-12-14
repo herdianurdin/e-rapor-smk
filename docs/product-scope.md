@@ -1,7 +1,7 @@
 # Cakupan Produk Awal
 
 **Status:** rancangan cakupan MVP  
-**Versi dokumen:** 0.2.1  
+**Versi dokumen:** 0.2.2
 **Pembaruan:** 14 Desember 2026
 
 ## 1. Dalam cakupan MVP
@@ -32,7 +32,8 @@
 - Kokurikuler dengan delapan dimensi profil lulusan dan satu deskripsi gabungan per siswa per semester.
 - PKL sebagai mata pelajaran dengan asesmen berbasis TP dan Rapor PKL terperinci: skor 0–100 dan deskripsi per TP, catatan pembimbing/instruktur, serta kehadiran.
 - Penilaian instruktur DUDI, laporan, dan presentasi menjadi bukti asesmen; tidak dirata-ratakan sebagai tiga nilai akhir terpisah.
-- Pemetaan satu nilai numerik ringkas PKL ke rapor semester utama masih terbuka (OQ-027).
+- Rapor semester utama menampilkan satu nilai numerik ringkas PKL yang ditetapkan secara holistik oleh guru pembimbing berdasarkan capaian TP dan keseluruhan bukti asesmen; tidak dihitung otomatis dengan formula rata-rata.
+- Administrator boleh membantu input skor/deskripsi PKL, tetapi guru pembimbing bertanggung jawab memeriksa bukti dan melakukan validasi akhir. Perubahan administrator dicatat pada audit log.
 
 ### D. Akhir tahun dan kelulusan
 - Indikator kenaikan kelas dan keputusan sekolah.
