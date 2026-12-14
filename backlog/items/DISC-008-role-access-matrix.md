@@ -1,18 +1,29 @@
 # DISC-008 — Finalisasi Matriks Hak Akses
 
 - **Prioritas:** P0
-- **Status:** Proposed
-- **Dependensi:** DISC-007
+- **Status:** Done — kebutuhan produk
+- **Dependensi:** —
 
 ## Tujuan
 
-Memastikan dua tipe akun utama memiliki batas akses yang konsisten.
+Memastikan dua jenis akun utama dan beberapa penugasan guru memiliki batas akses yang jelas.
 
-## Kriteria selesai
+## Keputusan yang didokumentasikan
 
-- Matriks administrator/guru tersedia.
-- Cakupan guru mapel, wali kelas, pembina, fasilitator, pembimbing PKL jelas.
-- Cakupan penerbitan rapor administrator dan wali kelas jelas.
-- Pembatasan akses lintas kelas diuji pada contoh.
-- Mekanisme koreksi dan audit dijelaskan.
-- Dokumen pengguna dan keputusan diperbarui.
+- MVP hanya memiliki Administrator dan Guru.
+- Satu akun Guru dapat memegang beberapa penugasan.
+- Hak akses mengikuti penugasan aktif: guru mapel, wali kelas, pembina ekstrakurikuler, koordinator/fasilitator kokurikuler, atau pembimbing PKL.
+- Administrator memiliki pengelolaan lintas kelas dalam satu sekolah.
+- Wali kelas hanya menerbitkan rapor rombel binaannya; administrator dapat mengelola seluruh kelas.
+- Tidak ada akun siswa, orang tua, atau instruktur DUDI pada MVP.
+- Audit log diperlukan untuk perubahan dan tindakan penting.
+
+## Kriteria selesai pada tingkat kebutuhan produk
+
+- Jenis akun dan penugasan dijelaskan pada `docs/accounts-and-access.md`.
+- Batas akses guru dan administrator dijelaskan pada `docs/school-and-user-requirements.md`.
+- Keputusan dicatat pada `docs/decision-log.md`.
+
+## Batas status
+
+Status Done ini hanya berlaku untuk klarifikasi kebutuhan. Matriks izin teknis, pengujian isolasi akses, dan pengujian keamanan masih menjadi pekerjaan tahap desain/pengembangan.

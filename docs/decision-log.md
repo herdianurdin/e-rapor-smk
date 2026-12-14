@@ -1,36 +1,44 @@
 # Catatan Keputusan Produk
 
-Dokumen ini menjadi referensi keputusan. Status harus diperbarui ketika pengguna mengubah atau menyetujui keputusan baru.
+Dokumen ini menjadi referensi utama keputusan. Status diperbarui saat pengguna menyetujui atau mengubah kebutuhan.
 
 ## Status
 
-- **Disepakati:** keputusan diterima secara eksplisit.
-- **Acuan:** tuntutan/referensi regulasi atau panduan.
-- **Usulan:** rekomendasi belum disahkan.
-- **Terbuka:** perlu keputusan tambahan.
+- **Disepakati:** keputusan diterima secara eksplisit dalam diskusi.
+- **Acuan:** regulasi/panduan yang perlu diterapkan dan diverifikasi.
+- **Usulan:** rekomendasi yang belum disahkan.
+- **Terbuka:** memerlukan keputusan tambahan.
+- **Di luar MVP:** belum menjadi kebutuhan versi pertama.
 
 ## A. Produk dan distribusi
 
 | ID | Keputusan | Status |
 |---|---|---|
 | PROD-001 | Aplikasi mandiri, satu instalasi untuk satu sekolah | Disepakati |
-| PROD-002 | Dapat diakses LAN maupun online melalui hosting/VPS/tunnel | Disepakati sebagai kebutuhan deployment |
+| PROD-002 | Akses LAN dan online melalui hosting/VPS; tunnel menjadi opsi tambahan | Disepakati |
 | PROD-003 | Tidak mewajibkan integrasi Dapodik | Disepakati |
 | PROD-004 | Target awal SMK swasta | Disepakati |
 | PROD-005 | Kurikulum Merdeka saja; K13 tidak menjadi cakupan aktif | Disepakati |
-| PROD-006 | Skenario awal 9 rombel × 30 siswa, kelas X–XII, contoh Farmasi/RPL | Disepakati sebagai baseline, bukan batas produk |
-| PROD-007 | Ringan, responsif, dan sanggup menangani pertumbuhan data | Disepakati sebagai prinsip |
+| PROD-006 | Baseline 9 rombel × sekitar 30 siswa, kelas X–XII, contoh Farmasi/RPL | Disepakati sebagai skenario awal, bukan batas produk |
+| PROD-007 | Ringan, responsif, dan dapat menangani pertumbuhan data | Disepakati sebagai prinsip |
+| PROD-008 | Cloudflare Tunnel dapat dipaketkan/didokumentasikan sebagai opsi akses jarak jauh | Disepakati sebagai opsi, bukan dependensi |
 
-## B. Pengguna dan master data
+## B. Pengguna, akun, dan master data
 
 | ID | Keputusan | Status |
 |---|---|---|
 | USER-001 | Dua jenis akun utama: administrator dan guru | Disepakati |
 | USER-002 | Guru dapat memiliki beberapa penugasan/jabatan dalam satu akun | Disepakati |
+| USER-003 | Tidak ada pendaftaran akun mandiri; administrator membuat akun guru | Disepakati |
+| USER-004 | Username menjadi identitas login; email opsional | Disepakati |
+| USER-005 | Login kata sandi biasa; MFA tidak menjadi kebutuhan MVP | Disepakati |
+| USER-006 | Reset kata sandi melalui administrator; administrator tidak melihat kata sandi lama | Disepakati |
+| USER-007 | Akun siswa, orang tua, instruktur DUDI, dan portal eksternal di luar MVP | Disepakati |
 | DATA-001 | Data master dapat dimasukkan manual dan melalui Excel | Disepakati |
-| DATA-002 | Import harus divalidasi dan memiliki preview | Disepakati sebagai kebutuhan |
-| DATA-003 | Identitas siswa/guru dipertahankan lintas periode | Disepakati |
-| DATA-004 | Keanggotaan rombel dan penugasan dicatat per periode | Disepakati sebagai kebutuhan |
+| DATA-002 | Impor harus divalidasi dan memiliki pratinjau sebelum konfirmasi | Disepakati |
+| DATA-003 | Impor MVP hanya untuk master data dan penempatan; tidak untuk nilai historis | Disepakati |
+| DATA-004 | Identitas siswa/guru dipertahankan lintas periode | Disepakati |
+| DATA-005 | Keanggotaan rombel dan penugasan dicatat per periode | Disepakati |
 
 ## C. Akademik dan penilaian
 
@@ -38,20 +46,23 @@ Dokumen ini menjadi referensi keputusan. Status harus diperbarui ketika pengguna
 |---|---|---|
 | ACAD-001 | Aplikasi mendukung struktur Kurikulum Merdeka | Disepakati |
 | ACAD-002 | Pelaksanaan operasional dapat disesuaikan KSP sekolah | Disepakati |
-| ACAD-003 | Struktur mapel berbeda sesuai tingkat/rombel dan KSP | Disepakati |
+| ACAD-003 | Struktur mapel dapat berbeda sesuai tingkat/rombel dan KSP | Disepakati |
 | ACAD-004 | TP mapel dikelola masing-masing guru per penugasan | Disepakati |
 | ACAD-005 | Guru mengisi nilai berdasarkan TP | Disepakati |
 | ACAD-006 | STS bersifat opsional | Disepakati |
-| ACAD-007 | Sumber STS dapat rata-rata TP atau input manual | Disepakati |
+| ACAD-007 | Sumber STS dapat berupa rata-rata TP atau input manual | Disepakati |
 | ACAD-008 | SAS diinput guru | Disepakati |
-| ACAD-009 | Formula nilai rapor rata-rata atau persentase | Disepakati |
+| ACAD-009 | Formula nilai rapor dapat berupa rata-rata atau bobot persentase | Disepakati |
 | ACAD-010 | Formula ditetapkan administrator dan seragam untuk semua mapel pada satu semester | Disepakati |
 | ACAD-011 | Jika STS aktif, komponen formula RTP + STS + SAS; jika tidak, RTP + SAS | Disepakati |
 | ACAD-012 | Komponen yang tidak digunakan tidak dihitung sebagai nol | Disepakati |
-| ACAD-013 | Deskripsi digenerate dari TP/capaian dan dapat diedit guru | Disepakati |
+| ACAD-013 | Deskripsi dibuat sistem dari TP/capaian dan dapat diedit guru | Disepakati |
 | ACAD-014 | Ambang nilai internal ditetapkan per semester 1–6 | Disepakati |
-| ACAD-015 | Indikator jumlah mapel di bawah ambang dapat dikonfigurasi, contoh 3 mapel | Disepakati sebagai indikator internal |
-| ACAD-016 | Ambang internal bukan KKM nasional dan bukan pengganti KKTP | Acuan/terminologi wajib |
+| ACAD-015 | Jumlah mapel di bawah ambang dapat menjadi indikator perhatian yang dikonfigurasi | Disepakati sebagai indikator internal |
+| ACAD-016 | Ambang internal bukan KKM nasional dan bukan pengganti KKTP | Acuan terminologi |
+| ACAD-017 | Pengisian nilai berbentuk tabel seperti spreadsheet, dengan navigasi keyboard dan salin-tempel Excel | Disepakati |
+| ACAD-018 | Tempelan Excel untuk nilai harus divalidasi/pratinjau sebelum diterapkan | Disepakati sebagai kebutuhan interaksi |
+| ACAD-019 | Nilai kosong tetap belum dinilai; validasi nilai 0–100 | Disepakati |
 
 ## D. Wali kelas dan rapor
 
@@ -63,12 +74,12 @@ Dokumen ini menjadi referensi keputusan. Status harus diperbarui ketika pengguna
 | HOM-004 | Wali kelas memeriksa nilai, kokurikuler, ekstrakurikuler, dan kelengkapan rapor | Disepakati |
 | HOM-005 | Rapor mencakup cover, biodata, isi, dan pengesahan | Disepakati sebagai kebutuhan dokumen |
 | HOM-006 | KHS sementara dikeluarkan dari MVP | Disepakati |
-| REPORT-001 | Administrator mengatur template, identitas, tempat/tanggal rapor | Disepakati |
-| REPORT-002 | Titimangsa dapat berubah sesuai jadwal sekolah | Disepakati |
-| REPORT-003 | Waktu penerbitan berbeda dari tanggal yang tercetak pada rapor | Disepakati |
+| REPORT-001 | Administrator mengatur template, identitas sekolah, dan titimangsa | Disepakati |
+| REPORT-002 | Titimangsa dapat diatur sesuai jadwal sekolah | Disepakati |
+| REPORT-003 | Waktu pembuatan/penerbitan file berbeda dari tanggal yang tercetak | Disepakati |
 | REPORT-004 | Administrator dan wali kelas boleh menerbitkan rapor sesuai cakupan akses | Disepakati |
 | REPORT-005 | Wali kelas hanya menerbitkan rapor rombel binaannya | Disepakati |
-| REPORT-006 | Penerbitan ulang/koreksi harus memiliki riwayat | Disepakati sebagai prinsip |
+| REPORT-006 | Penerbitan ulang/koreksi harus memiliki riwayat dan versi | Disepakati sebagai prinsip |
 
 ## E. Ekstrakurikuler dan kokurikuler
 
@@ -76,26 +87,26 @@ Dokumen ini menjadi referensi keputusan. Status harus diperbarui ketika pengguna
 |---|---|---|
 | EX-001 | Administrator membuat kegiatan dan menunjuk pembina | Disepakati sebagai rancangan |
 | EX-002 | Satu siswa dapat mengikuti beberapa kegiatan | Disepakati |
-| EX-003 | Penilaian ekstrakurikuler wajib memiliki predikat dan deskripsi | Disepakati |
+| EX-003 | Hasil ekstrakurikuler wajib memiliki predikat dan deskripsi | Disepakati |
 | EX-004 | Nilai angka/rata-rata tidak diperlukan untuk ekstrakurikuler | Disepakati |
-| EX-005 | Daftar predikat dapat dikonfigurasi; contoh SB/B/C/K belum dikunci | Usulan |
-| CO-001 | Mendukung bentuk kokurikuler sesuai kebijakan 2025 | Acuan |
+| EX-005 | Daftar predikat dapat dikonfigurasi; kosakata final sekolah belum dikunci | Terbuka |
+| CO-001 | Mendukung bentuk kokurikuler sesuai acuan kebijakan 2025 | Acuan |
 | CO-002 | Menggunakan delapan dimensi profil lulusan | Acuan |
 | CO-003 | Data kegiatan dan asesmen disimpan per kegiatan | Disepakati sebagai rancangan |
-| CO-004 | Rapor memuat satu deskripsi gabungan per siswa per semester | Acuan |
-| CO-005 | Model koordinator dan fasilitator | Usulan; perlu konfirmasi akhir |
+| CO-004 | Rapor memuat satu deskripsi gabungan per siswa per semester | Disepakati sebagai rancangan |
+| CO-005 | Pembagian kewenangan koordinator dan fasilitator kokurikuler | Terbuka |
 
 ## F. PKL
 
 | ID | Keputusan | Status |
 |---|---|---|
 | PKL-001 | Gunakan istilah Praktik Kerja Lapangan (PKL), bukan Prakerin | Disepakati |
-| PKL-002 | PKL menjadi mata pelajaran dan memiliki Rapor PKL terperinci | Acuan |
-| PKL-003 | Untuk SMK program 3 tahun, pengaturan standar kelas XII | Disepakati berdasarkan struktur |
+| PKL-002 | PKL menjadi mata pelajaran dan memiliki Rapor PKL terperinci | Acuan/rancangan |
+| PKL-003 | Untuk SMK program 3 tahun, pengaturan standar kelas XII | Disepakati berdasarkan struktur yang dibahas |
 | PKL-004 | Kelas XI bukan pilihan standar; pengecualian memerlukan dasar dan verifikasi | Disepakati sebagai pengaman |
 | PKL-005 | TP PKL dikelola administrator berdasarkan acuan CP/elemen dan penyusunan sekolah-DUDI | Disepakati |
-| PKL-006 | Penilaian meliputi DUDI, laporan, dan presentasi/sidang | Disepakati sebagai rancangan |
-| PKL-007 | Nilai akhir rata-rata otomatis dari tiga komponen | Disepakati sebagai kebijakan rancangan sekolah |
+| PKL-006 | Penilaian akhir mencakup DUDI, laporan PKL, dan presentasi/sidang | Disepakati sebagai rancangan |
+| PKL-007 | Nilai akhir adalah rata-rata otomatis tiga komponen | Disepakati sebagai kebijakan rancangan sekolah |
 | PKL-008 | Instruktur DUDI tidak memerlukan akun aplikasi untuk MVP | Disepakati sebagai batas MVP |
 | PKL-009 | Portal DUDI, GPS, portal siswa, dan jurnal digital kompleks di luar MVP | Disepakati sebagai batas MVP |
 
@@ -104,30 +115,68 @@ Dokumen ini menjadi referensi keputusan. Status harus diperbarui ketika pengguna
 | ID | Keputusan | Status |
 |---|---|---|
 | PERIOD-001 | Satu tahun ajaran terdiri dari semester ganjil dan genap | Disepakati |
-| PERIOD-002 | Ganjil ke genap pada tahun ajaran yang sama dapat menarik data semester sebelumnya dan disesuaikan | Disepakati |
+| PERIOD-002 | Ganjil ke genap dalam tahun ajaran sama dapat menarik data periode sebelumnya dan disesuaikan | Disepakati |
 | PERIOD-003 | Nilai/rapor semester lama tidak disalin ke semester baru | Disepakati |
-| PERIOD-004 | Tahun ajaran baru melakukan input/import kembali, tanpa tarik seluruh data otomatis lintas tahun | Disepakati |
+| PERIOD-004 | Tahun ajaran baru input/import ulang tanpa tarik semua data otomatis | Disepakati |
 | PERIOD-005 | Identitas lama dicocokkan agar tidak duplikat | Disepakati |
-| PERIOD-006 | Siswa lulus tidak dimasukkan sebagai aktif; tidak naik tetap pada tingkatnya | Disepakati |
+| PERIOD-006 | Siswa lulus tidak dimasukkan sebagai aktif; siswa tidak naik tetap pada tingkatnya | Disepakati |
 | PERIOD-007 | Menu kenaikan kelas hanya tersedia semester genap | Disepakati |
-| GRAD-001 | Keputusan kenaikan/kelulusan tidak ditentukan otomatis oleh sistem | Disepakati |
-| GRAD-002 | Administrator mengatur kriteria/indikator internal kenaikan dan kelulusan | Disepakati |
-| GRAD-003 | Status dapat mencakup naik, naik bersyarat, tidak naik, belum ditetapkan | Disepakati sebagai rancangan sekolah |
+| PERIOD-008 | Status semester Persiapan, Aktif, dan Ditutup | Disepakati |
+| PERIOD-009 | Hanya satu semester Aktif pada satu waktu; semester berikutnya boleh disiapkan | Disepakati |
+| PERIOD-010 | Semester Ditutup hanya dibuka kembali oleh administrator dengan alasan dan audit | Disepakati |
+| GRAD-001 | Kenaikan/kelulusan tidak ditentukan otomatis oleh sistem | Disepakati |
+| GRAD-002 | Administrator mengatur indikator internal kenaikan dan kelulusan | Disepakati |
+| GRAD-003 | Status dapat mencakup naik, naik bersyarat, tidak naik, dan belum ditetapkan sesuai kebijakan sekolah | Disepakati sebagai rancangan |
 | GRAD-004 | Ambang internal ditetapkan per semester 1–6 | Disepakati |
-| GRAD-005 | Keputusan akhir tetap melalui rapat/ketetapan sekolah | Acuan |
-| TRANS-001 | Transkrip mengisi otomatis dari riwayat nilai jika tersedia dan lengkap | Disepakati |
-| TRANS-002 | Data transkrip yang tidak lengkap dapat diisi manual | Disepakati |
-| TRANS-003 | Transkrip harus diverifikasi dan mengikuti format resmi yang berlaku | Acuan |
-| ALUM-001 | Siswa lulus dipindahkan status menjadi alumni tanpa menghapus riwayat | Disepakati |
+| GRAD-005 | Keputusan akhir melalui rapat/ketetapan sekolah | Acuan |
+| TRANS-001 | Transkrip diprefill dari riwayat nilai bila tersedia dan lengkap | Disepakati |
+| TRANS-002 | Data transkrip tidak lengkap dapat diisi manual | Disepakati |
+| TRANS-003 | Format transkrip mengikuti ketentuan resmi yang berlaku setelah divalidasi | Acuan |
+| ALUM-001 | Siswa lulus menjadi alumni tanpa menghapus riwayat | Disepakati |
 
-## H. Lisensi dan repository
+## H. Keamanan, audit, notifikasi, dan backup
 
 | ID | Keputusan | Status |
 |---|---|---|
-| LIC-001 | Penggunaan, perubahan, publikasi, distribusi, dan publikasi ulang memerlukan izin tertulis terlebih dahulu | Disepakati |
+| SEC-DEC-001 | Hak akses mengikuti penugasan dan cakupan sekolah; file rapor/leger tidak publik | Disepakati sebagai kebutuhan |
+| SEC-DEC-002 | Aktivitas penting dicatat dengan pengguna, waktu, objek, dan perubahan yang relevan | Disepakati |
+| SEC-DEC-003 | Guru/admin biasa tidak dapat mengubah atau menghapus audit log; koreksi dicatat sebagai peristiwa baru | Disepakati |
+| SEC-DEC-004 | Batas percobaan login dan sesi berakhir setelah tidak aktif | Disepakati sebagai kebutuhan; parameter teknis terbuka |
+| NOTIF-DEC-001 | Notifikasi MVP berada di dalam aplikasi dan dashboard tugas | Disepakati |
+| NOTIF-DEC-002 | Integrasi WhatsApp, email, SMS, dan notifikasi eksternal di luar MVP | Disepakati |
+| BACKUP-DEC-001 | Rekomendasi backup harian bila dapat dijadwalkan, manual kapan saja/sebelum perubahan besar | Disepakati sebagai rekomendasi, bukan kewajiban universal |
+| BACKUP-DEC-002 | Rekomendasi salinan di luar server, enkripsi, pemeriksaan integritas, dan uji restore berkala | Disepakati sebagai rekomendasi |
+| BACKUP-DEC-003 | Retensi awal 7 harian, 4 mingguan, 3 bulanan sebagai titik awal yang dapat disesuaikan | Disepakati sebagai rekomendasi |
+
+## I. UI/UX dan interaksi
+
+| ID | Keputusan | Status |
+|---|---|---|
+| UI-DEC-001 | Dashboard berbeda berdasarkan peran dan berorientasi pada pekerjaan | Disepakati |
+| UI-DEC-002 | Visualisasi progres, matriks kelengkapan, distribusi, dan status digunakan jika membantu pemeriksaan | Disepakati sebagai arah desain |
+| UI-DEC-003 | Tabel dengan pencarian/filter lebih utama untuk detail dan koreksi data | Disepakati sebagai prinsip |
+| UI-DEC-004 | Style Clean Minimal dengan sentuhan Soft & Friendly | Disepakati |
+| UI-DEC-005 | Tampilan responsif desktop/tablet/ponsel | Disepakati |
+| UI-DEC-006 | WCAG 2.2 Level AA sebagai sasaran desain dan pengujian, bukan klaim kepatuhan yang telah diverifikasi | Disepakati |
+| UI-DEC-007 | Tabel penilaian menyerupai spreadsheet dengan keyboard dan paste Excel tervalidasi | Disepakati |
+| UI-DEC-008 | Dashboard menampilkan notifikasi dan tugas sesuai penugasan | Disepakati |
+
+## J. Pertanyaan tambahan dan status usulan
+
+| ID | Item | Status |
+|---|---|---|
+| INIT-DEC-001 | Wizard konfigurasi awal untuk akun administrator, identitas sekolah, periode, ambang, impor master, dan pemeriksaan kesiapan | Usulan; menunggu persetujuan |
+| AUTH-DEC-001 | Detail aturan panjang kata sandi, timeout, dan reset ditetapkan pada spesifikasi keamanan berikutnya | Terbuka untuk detail teknis |
+| DEP-DEC-001 | Mode LAN, hosting/VPS, dan tunnel didukung melalui panduan deployment sesuai pilihan sekolah | Disepakati pada level kebutuhan; teknis terbuka |
+
+## K. Lisensi dan repository
+
+| ID | Keputusan | Status |
+|---|---|---|
+| LIC-001 | Penggunaan, perubahan, publikasi, distribusi, dan publikasi ulang memerlukan izin tertulis sebelumnya | Disepakati |
 | LIC-002 | Lisensi khusus bukan lisensi open-source | Disepakati |
-| LIC-003 | Repository GitHub harus Private selama izin tertulis wajib dipertahankan | Rekomendasi berdasarkan GitHub ToS |
+| LIC-003 | Repository GitHub harus Private selama izin tertulis wajib dipertahankan | Rekomendasi berdasarkan ketentuan GitHub; verifikasi visibilitas repository secara manual |
 
-## I. Keputusan yang belum final
+## L. Catatan keputusan yang masih terbuka
 
-Lihat [OPEN-QUESTIONS.md](OPEN-QUESTIONS.md). Jangan mengubah status usulan menjadi disepakati tanpa konfirmasi eksplisit.
+Lihat `OPEN-QUESTIONS.md`. Jangan mengubah status usulan/terbuka menjadi disepakati tanpa konfirmasi eksplisit.

@@ -1,76 +1,73 @@
 # Cakupan Produk Awal
 
 **Status:** rancangan cakupan MVP  
-**Versi:** 0.1.0
+**Versi dokumen:** 0.2.0  
+**Pembaruan:** 14 Desember 2026
 
 ## 1. Dalam cakupan MVP
 
 ### A. Fondasi sekolah dan periode
 - Identitas sekolah dan pengaturan dokumen.
-- Tahun ajaran dan semester ganjil/genap.
-- Data guru dan siswa.
-- Program/konsentrasi keahlian.
-- Rombongan belajar dan anggota rombel.
-- Mata pelajaran dan pembagian tugas guru.
-- Penugasan wali kelas dan pembina kegiatan.
-- Input manual serta impor/ekspor Excel.
+- Tahun ajaran, semester ganjil/genap, dan status Persiapan/Aktif/Ditutup.
+- Maksimal satu semester Aktif dalam satu waktu.
+- Data guru, siswa, program/konsentrasi, rombel, keanggotaan rombel, mata pelajaran, dan penugasan.
+- Input manual serta impor Excel data master/penempatan dengan validasi, pratinjau, dan konfirmasi.
+- Akun Administrator dan Guru; satu guru dapat memiliki banyak penugasan.
 
 ### B. Penilaian intrakurikuler
-- Pengelolaan CP sebagai referensi nasional yang relevan.
-- ATP/TP dikelola oleh masing-masing guru sesuai penugasan mata pelajaran dan kelas.
+- CP sebagai referensi nasional yang relevan.
+- ATP/TP dikelola masing-masing guru per penugasan mapel/rombel.
 - KKTP/kriteria ketercapaian dikelola sesuai kebutuhan pembelajaran.
-- Nilai TP per siswa.
-- STS opsional.
-- SAS.
-- Penghitungan nilai rapor dengan metode rata-rata atau bobot persentase yang ditentukan administrator untuk seluruh mata pelajaran pada semester yang sama.
-- Deskripsi capaian yang dibuat sistem dari TP/capaian dan dapat diedit guru.
+- Nilai TP, STS opsional, SAS, formula nilai rapor, dan deskripsi yang dapat diedit.
+- Pengisian nilai menggunakan tabel seperti spreadsheet, navigasi keyboard, salin-tempel Excel dengan validasi, dan penyimpanan yang jelas.
+- Ambang nilai internal semester 1–6 sebagai indikator, bukan keputusan otomatis.
 
-### C. Pengelolaan laporan
-- Rapor intrakurikuler.
-- Kokurikuler.
-- Ekstrakurikuler.
-- Kehadiran dan catatan wali kelas.
-- Biodata dan kelengkapan dokumen.
-- Preview dan penerbitan rapor oleh administrator atau wali kelas sesuai hak akses.
-- PDF per siswa dan usulan PDF gabungan per kelas.
-- Titimangsa rapor yang dapat diatur administrator.
+### C. Modul laporan dan kegiatan
+- Rapor intrakurikuler, kokurikuler, ekstrakurikuler, kehadiran, dan catatan wali kelas.
+- Preview, pengecekan kelengkapan, dan penerbitan rapor oleh administrator/wali kelas sesuai cakupan akses.
+- Riwayat versi untuk penerbitan dan koreksi rapor.
+- PDF per siswa; PDF gabungan per kelas masih perlu keputusan final.
+- Ekstrakurikuler dengan predikat dan deskripsi.
+- Kokurikuler dengan delapan dimensi profil lulusan dan satu deskripsi gabungan per siswa per semester.
+- PKL sebagai mata pelajaran dan Rapor PKL terperinci.
 
-### D. Kegiatan khusus SMK
-- PKL sebagai mata pelajaran dan dokumen Rapor PKL.
-- UKK sebagai kebutuhan yang perlu ditinjau untuk tahap berikutnya.
+### D. Akhir tahun dan kelulusan
+- Indikator kenaikan kelas dan keputusan sekolah.
+- Penetapan kelulusan kelas XII oleh sekolah.
+- SKL dan transkrip mengikuti pedoman resmi setelah format divalidasi.
+- Data alumni dan riwayat akademik.
 
-### E. Akhir tahun dan kelulusan
-- Indikator kenaikan kelas per semester.
-- Keputusan kenaikan kelas berdasarkan keputusan sekolah.
-- Penetapan kelulusan kelas XII.
-- SKL dan transkrip sesuai pedoman yang berlaku, setelah format divalidasi.
-- Data alumni dan riwayat akademiknya.
+### E. Operasional dan akses
+- Dashboard berbasis peran dan pekerjaan.
+- Visualisasi progres/kelengkapan dan tabel pemeriksaan.
+- Notifikasi di dalam aplikasi; tidak ada integrasi WhatsApp/email/SMS pada MVP.
+- Audit log aktivitas penting.
+- Backup dan restore dengan rekomendasi operasional yang dapat disesuaikan sekolah.
+- Akses LAN dan online melalui hosting/VPS; Cloudflare Tunnel menjadi opsi deployment tambahan.
+- Antarmuka Clean Minimal + Soft & Friendly, responsif, dengan WCAG 2.2 AA sebagai target aksesibilitas.
 
 ## 2. Di luar MVP atau belum diputuskan
 
 - Integrasi dan sinkronisasi Dapodik.
+- Impor nilai rapor historis dari Excel. (Salin-tempel Excel saat input nilai tetap didukung.)
 - Portal orang tua atau siswa.
 - Portal instruktur DUDI/perusahaan.
-- Pelacakan GPS PKL.
-- Pengisian jurnal PKL langsung oleh siswa melalui akun aplikasi.
+- Pelacakan GPS PKL dan jurnal digital kompleks oleh siswa.
 - Pengelolaan kerja sama industri secara menyeluruh.
-- Skill Passport.
+- Skill Passport dan UKK terintegrasi; perlu peninjauan lanjutan.
 - Sistem penerbitan ijazah nasional.
 - KHS sementara.
-- Sistem transkrip/ijazah yang menggantikan sistem pemerintah.
 - Portal alumni dan tracer study.
-- Otomasi keputusan naik kelas atau kelulusan.
-- Arsitektur dan pilihan teknologi.
+- Otomasi keputusan naik kelas/kelulusan.
+- MFA dan Single Sign-On.
+- Integrasi notifikasi eksternal.
+- Wizard konfigurasi awal: masih usulan, menunggu persetujuan.
+- Arsitektur, pilihan teknologi, database, API, dan skills/instruksi AI agent.
 
 ## 3. Batas tanggung jawab aplikasi
 
-Aplikasi membantu pencatatan, pemeriksaan, perhitungan, dan penerbitan dokumen internal. Aplikasi tidak menentukan sendiri kelulusan atau kenaikan kelas, tidak menerbitkan ijazah nasional, dan tidak menggantikan kewajiban pelaporan sekolah melalui sistem pemerintah yang berlaku.
+Aplikasi membantu pencatatan, pemeriksaan, perhitungan, dan penerbitan dokumen internal. Aplikasi tidak menentukan sendiri kenaikan kelas atau kelulusan, tidak menerbitkan ijazah nasional, dan tidak menggantikan kewajiban pelaporan sekolah melalui sistem pemerintah yang berlaku.
 
 ## 4. Prinsip perubahan cakupan
 
-Penambahan fitur harus didahului:
-1. alasan kebutuhan dan pengguna yang jelas;
-2. pemeriksaan kesesuaian regulasi;
-3. analisis dampak terhadap data dan alur yang sudah disepakati;
-4. penentuan prioritas;
-5. pembaruan dokumen dan backlog sebelum implementasi.
+Penambahan fitur harus didahului alasan kebutuhan, pemeriksaan regulasi, analisis dampak, prioritas, serta pembaruan dokumen dan backlog sebelum implementasi. Rancangan teknis tidak boleh diputuskan sebelum kebutuhan produk selesai dan disetujui.

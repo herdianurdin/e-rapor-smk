@@ -1,13 +1,15 @@
 {
   "project": "Rancangan e-Rapor SMK",
-  "package_version": "0.1.0",
+  "package_version": "0.2.0",
   "prepared_on": "2026-12-14",
-  "file_count": 35,
+  "file_count": 42,
   "files": [
     "LICENSE",
     "README.md",
     "backlog/BACKLOG.md",
     "backlog/README.md",
+    "backlog/items/AUTH-001-account-access.md",
+    "backlog/items/DEP-001-deployment-targets.md",
     "backlog/items/DISC-001-regulatory-audit.md",
     "backlog/items/DISC-002-assessment-design.md",
     "backlog/items/DISC-003-promotion-criteria.md",
@@ -17,17 +19,21 @@
     "backlog/items/DISC-007-end-to-end-cycle.md",
     "backlog/items/DISC-008-role-access-matrix.md",
     "backlog/items/DISC-009-requirements-audit.md",
+    "backlog/items/OPS-005-initial-setup-wizard.md",
     "backlog/items/SEC-001-security-discovery.md",
+    "backlog/items/UX-001-ui-ux-dashboard.md",
     "backlog/priorities.md",
     "backlog/templates/backlog-item-template.md",
     "docs/OPEN-QUESTIONS.md",
     "docs/README.md",
     "docs/academic-periods.md",
     "docs/academic-structure.md",
+    "docs/accounts-and-access.md",
     "docs/assessment-and-grading.md",
     "docs/cocurricular.md",
     "docs/data-management-and-import.md",
     "docs/decision-log.md",
+    "docs/deployment-and-installation.md",
     "docs/extracurricular.md",
     "docs/homeroom-workflow.md",
     "docs/pkl.md",
@@ -38,6 +44,7 @@
     "docs/report-card.md",
     "docs/school-and-user-requirements.md",
     "docs/security-backup-restore.md",
-    "docs/teacher-workflow.md"
+    "docs/teacher-workflow.md",
+    "docs/ui-ux-and-dashboards.md"
   ]
 }

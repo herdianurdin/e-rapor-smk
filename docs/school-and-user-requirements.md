@@ -2,16 +2,16 @@
 
 ## 1. Model penggunaan
 
-- Aplikasi bersifat self-hosted/mandiri.
+- Aplikasi bersifat mandiri/self-hosted.
 - Satu instalasi untuk satu sekolah.
-- Tidak ada pusat data yang menggabungkan banyak sekolah.
-- Aplikasi dapat diakses melalui LAN atau internet sesuai konfigurasi hosting/server sekolah.
-- Tidak ada ketergantungan wajib pada Dapodik.
-- Satu sekolah mengelola akun, data, konfigurasi, dan dokumen sendiri.
+- Data satu sekolah tidak digabung dengan data sekolah lain.
+- Aplikasi mendukung akses melalui jaringan lokal (LAN) dan akses online sesuai lingkungan hosting/server sekolah.
+- Integrasi atau sinkronisasi Dapodik tidak diwajibkan.
+- Sekolah mengelola akun, data, konfigurasi, dan dokumennya sendiri.
 
 ## 2. Kondisi dokumen KSP sekolah contoh
 
-Belum ada dokumen KSP/KOSP dari sekolah contoh yang disediakan dalam diskusi. Karena itu, rancangan aplikasi tidak boleh mengarang struktur kurikulum sekolah. Struktur referensi nasional disediakan sebagai titik awal; sekolah tetap perlu menetapkan KSP dan administrator mengonfigurasi data akademik sesuai dokumen sekolah yang sah.
+Belum ada dokumen KSP/KOSP sekolah contoh yang menjadi sumber konfigurasi. Aplikasi tidak boleh mengarang struktur kurikulum sekolah. Struktur referensi nasional dapat menjadi titik awal, sedangkan sekolah menetapkan KSP dan administrator mengonfigurasi data akademik sesuai dokumen sekolah yang sah.
 
 ## 3. Profil skenario awal
 
@@ -25,69 +25,45 @@ Belum ada dokumen KSP/KOSP dari sekolah contoh yang disediakan dalam diskusi. Ka
 | Program contoh | Farmasi dan RPL |
 | Kurikulum produk | Kurikulum Merdeka |
 
-Profil ini adalah contoh uji kebutuhan, bukan batas kapasitas atau konfigurasi wajib.
+Profil ini merupakan contoh uji kebutuhan, bukan batas kapasitas atau konfigurasi wajib.
 
 ## 4. Jenis akun
 
 ### Administrator
 
-Mengelola:
-- identitas sekolah;
-- tahun ajaran dan semester;
-- data master sekolah;
-- input manual dan impor Excel;
-- struktur program/konsentrasi, rombel, dan mata pelajaran;
-- penugasan guru;
-- pengaturan penilaian dan ambang internal sekolah;
-- template rapor dan titimangsa;
-- penerbitan rapor lintas kelas;
-- kenaikan kelas dan kelulusan;
-- SKL, transkrip, alumni;
-- pengelolaan backup, restore, dan audit setelah dirancang.
+Mengelola identitas sekolah, tahun ajaran/semester, master data, impor Excel, struktur program/rombel/mapel, penugasan, formula dan ambang internal, template rapor, backup/restore, akun guru, serta penerbitan dan administrasi akademik lintas kelas.
 
 ### Guru
 
-Satu akun guru dapat memegang beberapa penugasan:
-- guru mata pelajaran;
-- wali kelas;
-- pembina ekstrakurikuler;
-- koordinator/fasilitator kokurikuler;
-- guru pembimbing PKL;
-- penilai/penguji jika ditugaskan.
-
-Menu dan kewenangan guru ditentukan oleh penugasan aktif, bukan dengan membuat akun berbeda untuk setiap jabatan.
+Satu akun dapat memegang beberapa penugasan: guru mapel, wali kelas, pembina ekstrakurikuler, koordinator/fasilitator kokurikuler, pembimbing PKL, atau penilai sesuai tugas. Menu dan kewenangan muncul mengikuti penugasan aktif.
 
 ## 5. Batas akses
 
-- Guru mata pelajaran hanya mengelola penilaian pada penugasan mata pelajaran dan kelas yang menjadi tanggung jawabnya.
-- Guru tidak mengubah formula umum atau bobot penilaian yang ditetapkan administrator.
-- Wali kelas hanya mengelola data administrasi dan penerbitan untuk rombel binaannya.
+- Guru mapel hanya mengelola TP dan penilaian pada mapel/rombel yang ditugaskan.
+- Guru tidak mengubah formula umum atau bobot semester yang ditetapkan administrator.
+- Wali kelas mengelola tugas administrasi, kelengkapan rapor, dan penerbitan untuk rombel binaannya.
 - Wali kelas tidak mengubah nilai akademik yang menjadi tanggung jawab guru mapel.
-- Pembina hanya mengelola kegiatan ekstrakurikuler yang ditugaskan.
-- Guru kokurikuler hanya mengakses kegiatan/kelompok yang ditugaskan.
-- Guru pembimbing PKL mengakses kelompok dan siswa bimbingannya.
-- Administrator mempunyai akses lintas kelas untuk pengelolaan sekolah.
+- Pembina ekstrakurikuler hanya mengelola kegiatan yang ditugaskan.
+- Guru kokurikuler mengakses kegiatan/kelompok sesuai penugasan.
+- Pembimbing PKL mengakses kelompok dan siswa bimbingannya.
+- Administrator memiliki akses lintas kelas untuk pengelolaan sekolah.
+- Hak akses digabung berdasarkan beberapa penugasan guru; adanya satu penugasan tidak otomatis memberi akses ke semua modul.
 
 ## 6. Pengguna eksternal
 
-Untuk MVP:
-- tidak perlu akun siswa;
-- tidak perlu akun orang tua;
-- tidak perlu akun instruktur DUDI;
-- tidak perlu portal perusahaan.
+Untuk MVP tidak disediakan akun siswa, orang tua, instruktur DUDI, atau portal perusahaan. Dokumen/hasil dari pihak eksternal dimasukkan oleh guru atau administrator sesuai tanggung jawabnya.
 
-Dokumen atau hasil penilaian dari pihak eksternal dapat dimasukkan oleh guru/administrator sesuai tanggung jawabnya.
+## 7. Pengalaman pengguna
 
-## 7. Prinsip UI/UX yang disepakati
-
-- Antarmuka sederhana dan responsif.
-- Menu mengikuti pekerjaan pengguna.
-- Guru tidak melihat menu yang tidak relevan dengan penugasannya.
-- Daftar siswa/nilai harus dapat dicari dan difilter.
+- Dashboard berbeda berdasarkan peran, tetapi menggunakan pola UI yang konsisten.
+- Menu mengikuti pekerjaan dan penugasan pengguna.
+- Guru tidak ditampilkan menu yang tidak relevan.
+- Daftar siswa/nilai mendukung pencarian, filter, pengurutan, dan pagination.
 - Status pekerjaan dan kekurangan data terlihat jelas.
-- Proses input massal dan input satu per satu sama-sama tersedia.
-- Jangan meminta guru memahami konfigurasi teknis sistem.
+- Pengisian massal dan input satu per satu sama-sama tersedia.
+- Guru tidak perlu memahami konfigurasi teknis sistem.
+- Detail style dan visualisasi diatur pada `ui-ux-and-dashboards.md`.
 
-## 8. Kebutuhan performa pada tingkat produk
+## 8. Performa pada tingkat kebutuhan produk
 
-Aplikasi harus dirancang untuk memproses data siswa, kelas, mapel, TP, nilai, dan riwayat semester tanpa memuat seluruh data ke satu tampilan sekaligus. Angka 270 siswa menjadi baseline awal, tetapi kapasitas lebih tinggi harus diuji pada fase desain dan pengembangan.
+Aplikasi perlu menangani siswa, kelas, mapel, TP, nilai, dan riwayat semester tanpa memuat seluruh data ke satu tampilan sekaligus. Angka 270 siswa menjadi baseline awal; kapasitas lebih tinggi perlu diuji pada fase desain dan pengembangan.

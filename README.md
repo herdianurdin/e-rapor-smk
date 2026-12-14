@@ -1,63 +1,60 @@
 # Rancangan e-Rapor SMK
 
-> **Status proyek:** tahap penemuan kebutuhan dan perancangan konsep produk  
-> **Versi dokumen:** 0.1.0  
-> **Tanggal paket:** 14 Desember 2026  
+> **Status proyek:** Product Discovery & Requirements — kebutuhan produk sedang dituntaskan  
+> **Versi dokumen:** 0.2.0  
+> **Tanggal pembaruan:** 14 Desember 2026  
 > **Kurikulum sasaran:** Kurikulum Merdeka  
 > **Status implementasi:** belum dimulai
 
 ## Tentang proyek
 
-Proyek ini merancang aplikasi e-Rapor SMK yang lebih sederhana dan mudah digunakan untuk kebutuhan pengelolaan hasil belajar dan penerbitan rapor internal sekolah. Aplikasi ditujukan untuk digunakan oleh banyak SMK swasta melalui **satu instalasi untuk satu sekolah**.
+Proyek ini merancang aplikasi e-Rapor SMK yang sederhana, ringan, responsif, dan dapat digunakan oleh banyak SMK swasta. Setiap sekolah menggunakan **satu instalasi mandiri dengan penyimpanan data sekolahnya sendiri**.
 
-Aplikasi dirancang sebagai aplikasi web mandiri yang dapat ditempatkan pada server lokal sekolah, web hosting umum, VPS, atau server lokal yang diakses melalui tunnel. Aplikasi tidak bergantung pada integrasi Dapodik. Data sekolah dapat dimasukkan secara manual maupun melalui file Excel.
+Aplikasi direncanakan sebagai aplikasi web yang dapat dijalankan pada server lokal sekolah (LAN), hosting/VPS, atau server lokal yang diakses dari internet melalui opsi tunnel. Aplikasi tidak mewajibkan integrasi atau sinkronisasi Dapodik. Data master sekolah dapat dimasukkan secara manual atau melalui impor Excel.
 
-Rancangan awal menggunakan skenario sekolah dengan 9 rombongan belajar, masing-masing sekitar 30 siswa (sekitar 270 siswa), tingkat X–XII, dan contoh program/keahlian Farmasi serta RPL. Angka ini adalah skenario awal untuk menguji kebutuhan, bukan batas kapasitas produk.
+Skenario uji awal menggunakan 9 rombongan belajar, sekitar 30 siswa per rombel (sekitar 270 siswa), tingkat X–XII, dan contoh program/konsentrasi Farmasi serta RPL. Angka ini adalah baseline kebutuhan, bukan batas kapasitas produk.
 
 ## Prinsip produk
 
-1. Sederhana bagi administrator, guru, dan wali kelas.
-2. Satu instalasi digunakan oleh satu sekolah; data sekolah tidak digabung dengan sekolah lain.
-3. Mendukung akses LAN maupun online sesuai lingkungan hosting sekolah.
-4. Tidak mewajibkan integrasi atau sinkronisasi Dapodik.
-5. Data master dapat dimasukkan manual maupun diimpor dari Excel.
-6. Menjaga riwayat siswa, nilai, dan rapor lintas semester serta tahun ajaran.
-7. Mengikuti Kurikulum Merdeka dan mengakomodasi kebijakan operasional Kurikulum Satuan Pendidikan (KSP) masing-masing sekolah.
-8. Keputusan akademik seperti kenaikan kelas dan kelulusan tetap menjadi kewenangan sekolah; aplikasi hanya membantu pemeriksaan dan dokumentasi.
-9. Mengutamakan data yang akurat, akses yang sesuai tugas, dan kemudahan pencadangan/pemulihan.
+1. Sederhana bagi administrator dan guru; satu akun guru dapat memegang beberapa penugasan.
+2. Satu instalasi digunakan satu sekolah dan tidak menggabungkan data antarsekolah.
+3. Mendukung akses LAN dan online; Cloudflare Tunnel merupakan opsi tambahan, bukan dependensi aplikasi.
+4. Tidak mewajibkan Dapodik.
+5. Data master dapat diinput manual atau diimpor dari Excel dengan validasi dan pratinjau.
+6. Data, penempatan rombel, penugasan, penilaian, dan rapor memiliki konteks periode serta riwayat yang jelas.
+7. Mengikuti Kurikulum Merdeka dengan ruang konfigurasi sesuai KSP sekolah.
+8. Kenaikan kelas dan kelulusan tetap merupakan keputusan sekolah, bukan keputusan otomatis sistem.
+9. Mengutamakan pelindungan data, hak akses sesuai penugasan, audit aktivitas, dan backup yang dapat dipulihkan.
+10. Antarmuka berorientasi pada pekerjaan pengguna, mudah dibaca, dan nyaman digunakan pada desktop maupun ponsel.
 
-## Pengguna utama
+## Pengguna dan akun
 
-- **Administrator:** menyiapkan identitas sekolah, periode akademik, data master, penugasan, pengaturan nilai, format rapor, dan pengelolaan sistem.
-- **Guru:** satu akun dapat memiliki beberapa penugasan, misalnya guru mata pelajaran, wali kelas, pembina ekstrakurikuler, koordinator/fasilitator kokurikuler, atau pembimbing PKL. Menu tersedia berdasarkan penugasan.
+MVP memiliki dua jenis akun: **Administrator** dan **Guru**. Administrator membuat serta mengelola akun guru; pendaftaran mandiri tidak disediakan. Guru dapat memegang beberapa penugasan seperti guru mata pelajaran, wali kelas, pembina ekstrakurikuler, koordinator/fasilitator kokurikuler, dan pembimbing PKL. Hak akses guru mengikuti penugasan yang aktif.
 
-Tidak dirancang akun terpisah untuk setiap jabatan guru. Instruktur DUDI dan orang tua belum menjadi pengguna aplikasi pada cakupan awal.
+Login menggunakan username; email bersifat opsional. MFA tidak menjadi kebutuhan MVP. Belum ada akun siswa, orang tua, atau instruktur DUDI.
 
-## Status ruang lingkup
+## Kebutuhan produk yang telah dibahas
 
-### Sudah dibahas sebagai kebutuhan produk
+- Data master sekolah, guru, siswa, program/konsentrasi, rombel, mata pelajaran, dan penugasan.
+- Impor Excel khusus data master dan penempatan; impor nilai historis tidak termasuk MVP.
+- Pengelolaan tahun ajaran dan semester dengan status Persiapan, Aktif, dan Ditutup; hanya satu semester Aktif pada satu waktu.
+- Penilaian mata pelajaran berbasis TP, STS opsional, SAS, formula nilai rapor, dan deskripsi capaian yang dapat diedit.
+- Pengisian nilai berbentuk tabel seperti spreadsheet serta dukungan salin-tempel dari Excel dengan validasi.
+- Modul wali kelas, ekstrakurikuler, kokurikuler, dan PKL.
+- Penerbitan rapor, koreksi berversi, PDF per siswa, dan kebutuhan PDF gabungan kelas yang masih perlu dipastikan.
+- Kenaikan kelas, kelulusan, SKL, transkrip, dan alumni dengan keputusan akhir oleh sekolah.
+- Audit log, notifikasi dalam aplikasi, dashboard berbasis tugas, serta rekomendasi backup/restore.
+- Akses LAN, hosting/VPS, dan Cloudflare Tunnel sebagai opsi tambahan.
 
-- Data master sekolah, guru, siswa, program/konsentrasi keahlian, rombel, mata pelajaran, dan penugasan.
-- Input manual dan impor Excel.
-- Manajemen tahun ajaran dan semester.
-- Penilaian mata pelajaran berbasis TP, STS opsional, SAS, formula nilai rapor, serta deskripsi yang dapat diedit.
-- Modul wali kelas dan kelengkapan dokumen rapor.
-- Ekstrakurikuler dengan predikat dan deskripsi.
-- Kokurikuler dengan delapan dimensi profil lulusan dan satu deskripsi gabungan per siswa per semester.
-- PKL sebagai mata pelajaran khusus SMK dan dokumen Rapor PKL.
-- Kenaikan kelas, kelulusan, SKL, transkrip, dan alumni.
-- Hak penerbitan rapor oleh administrator dan wali kelas sesuai cakupan kelas.
+## Arah UI yang disepakati
 
-### Belum dibahas sampai tuntas
+Clean Minimal dengan sentuhan Soft & Friendly. Dashboard berbeda sesuai peran, berorientasi pada pekerjaan dan kelengkapan data. Visualisasi dipakai untuk membaca progres, distribusi, serta anomali; tabel tetap menjadi pilihan utama untuk detail dan koreksi data. WCAG 2.2 Level AA menjadi sasaran aksesibilitas desain dan pengujian, bukan klaim kepatuhan yang sudah teruji.
 
-- Detail backup, restore, keamanan, retensi, dan perlindungan data.
-- Detail format resmi transkrip dan pemetaan nilai historis ke transkrip.
-- Detail KSP, daftar mapel, serta struktur program/konsentrasi per sekolah.
-- Rubrik terperinci untuk PKL dan kokurikuler.
-- Ketentuan final deskripsi otomatis dan pembulatan nilai.
-- Arsitektur sistem, desain basis data, framework, API, desain UI/UX, dan instruksi/skills AI agent.
+## Yang belum menjadi rancangan teknis
 
-Lihat [docs/OPEN-QUESTIONS.md](docs/OPEN-QUESTIONS.md) dan [backlog/BACKLOG.md](backlog/BACKLOG.md).
+Belum ada keputusan final tentang arsitektur sistem, skema/database, framework, bahasa pemrograman, API, mekanisme autentikasi teknis, desain deployment terperinci, atau skills/instruksi AI agent. Dokumen saat ini menjelaskan kebutuhan produk dan batas perilaku yang diharapkan, bukan cara teknis membangunnya.
+
+Wizard konfigurasi awal saat instalasi masih berupa rekomendasi dan menunggu keputusan. Detail kebijakan kata sandi, timeout sesi, retensi audit log, serta sejumlah aturan transkrip/PKL juga masih terbuka.
 
 ## Struktur repository
 
@@ -65,6 +62,7 @@ Lihat [docs/OPEN-QUESTIONS.md](docs/OPEN-QUESTIONS.md) dan [backlog/BACKLOG.md](
 .
 ├── README.md
 ├── LICENSE
+├── PACKAGE-MANIFEST.json
 ├── docs/
 │   ├── README.md
 │   ├── product-vision.md
@@ -82,6 +80,9 @@ Lihat [docs/OPEN-QUESTIONS.md](docs/OPEN-QUESTIONS.md) dan [backlog/BACKLOG.md](
 │   ├── promotion-graduation-alumni.md
 │   ├── academic-periods.md
 │   ├── data-management-and-import.md
+│   ├── accounts-and-access.md
+│   ├── ui-ux-and-dashboards.md
+│   ├── deployment-and-installation.md
 │   ├── security-backup-restore.md
 │   ├── decision-log.md
 │   └── OPEN-QUESTIONS.md
@@ -96,23 +97,22 @@ Lihat [docs/OPEN-QUESTIONS.md](docs/OPEN-QUESTIONS.md) dan [backlog/BACKLOG.md](
 ## Cara membaca dokumen
 
 1. Mulai dari `docs/product-vision.md` dan `docs/product-scope.md`.
-2. Baca `docs/regulatory-references.md` sebelum mengubah keputusan yang terkait ketentuan pendidikan.
-3. Baca dokumen modul untuk memahami kebutuhan per peran.
-4. Periksa `docs/decision-log.md` untuk membedakan keputusan yang sudah disepakati dan usulan.
-5. Periksa `docs/OPEN-QUESTIONS.md` dan `backlog/BACKLOG.md` sebelum memulai tahap berikutnya.
+2. Baca `docs/regulatory-references.md` untuk acuan pendidikan dan pelindungan data.
+3. Baca dokumen modul sesuai pekerjaan yang sedang ditinjau.
+4. Gunakan `docs/decision-log.md` untuk keputusan yang sudah disetujui.
+5. Periksa `docs/OPEN-QUESTIONS.md` sebelum membuat asumsi atau menyusun spesifikasi lebih lanjut.
+6. Gunakan `backlog/BACKLOG.md` sebagai urutan pekerjaan penuntasan kebutuhan.
 
 ## Status backlog
 
-Backlog awal hanya berisi pekerjaan penuntasan kebutuhan, validasi regulasi, dan dokumentasi produk. **Backlog implementasi teknis belum dibuat** karena arsitektur dan pilihan teknologi belum dibahas.
+Backlog saat ini berisi discovery, validasi regulasi, dan dokumentasi kebutuhan. **Backlog implementasi teknis belum dibuat.** Arsitektur, basis data, framework, API, strategi testing teknis, dan skills AI agent baru dibahas setelah kebutuhan produk disepakati dan diaudit.
 
 ## Lisensi dan kerahasiaan
 
-Proyek ini menggunakan ketentuan **Proprietary — Prior Written Permission Required**. Penggunaan, penyalinan, modifikasi, pengembangan turunan, pemasangan, distribusi, publikasi, dan publikasi ulang memerlukan izin tertulis terlebih dahulu dari pemegang hak cipta. Lihat [LICENSE](LICENSE).
+Proyek menggunakan ketentuan **Proprietary — Prior Written Permission Required**. Penggunaan, penyalinan, modifikasi, pengembangan turunan, pemasangan, distribusi, publikasi, dan publikasi ulang memerlukan izin tertulis terlebih dahulu dari pemegang hak cipta. Lihat [LICENSE](LICENSE).
 
-**Penting untuk GitHub:** selama syarat izin tertulis tersebut dipertahankan, repository harus menggunakan visibilitas **Private**. Menurut GitHub Terms of Service yang berlaku sejak 27 April 2026, repository publik memberi pengguna GitHub hak untuk melihat dan melakukan fork melalui layanan GitHub. Ketentuan platform tersebut tidak dapat dihapus hanya dengan menambahkan lisensi khusus. Referensi: [GitHub Terms of Service, bagian D.5](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) dan [GitHub — Licensing a repository](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository).
-
-Sebelum repository dibuat atau dipublikasikan, ganti placeholder pemegang hak cipta di `LICENSE` dengan nama pemegang hak yang benar. Dokumen ini bukan nasihat hukum; pemegang hak dapat meminta pemeriksaan hukum sebelum distribusi komersial atau penegakan lisensi.
+Selama ketentuan tersebut dipertahankan, repository harus berstatus **Private**. Periksa dan ubah visibilitas repository secara manual bila masih Public. Pastikan placeholder pemegang hak cipta pada `LICENSE` telah diganti dengan nama yang benar sebelum distribusi. Dokumen ini bukan nasihat hukum.
 
 ## Catatan penting
 
-Dokumen ini adalah rancangan kebutuhan produk, bukan pernyataan bahwa aplikasi sudah sesuai seluruh regulasi atau siap digunakan sekolah. Setiap ketentuan pendidikan harus diverifikasi kembali terhadap regulasi dan panduan resmi yang berlaku pada saat implementasi dan penggunaan.
+Dokumen ini adalah rancangan kebutuhan produk, bukan pernyataan bahwa aplikasi sudah dibangun atau telah memenuhi seluruh regulasi. Ketentuan pendidikan dan pelindungan data harus diverifikasi kembali terhadap sumber resmi yang berlaku pada saat implementasi dan penggunaan.
