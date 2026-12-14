@@ -1,0 +1,67 @@
+# Referensi Regulasi dan Panduan
+
+**Tanggal pemeriksaan referensi:** 14 Desember 2026  
+**Catatan:** daftar ini adalah referensi awal, bukan pendapat hukum atau jaminan bahwa semua dokumen telah mencakup seluruh perubahan regulasi. Status dan ketentuan harus diperiksa ulang sebelum implementasi dan sebelum aplikasi digunakan sekolah.
+
+## 1. Kurikulum dan struktur SMK
+
+| Referensi | Relevansi | Tautan |
+|---|---|---|
+| Permendikbudristek No. 12 Tahun 2024 sebagaimana diubah Permendikdasmen No. 13 Tahun 2025 | Kerangka dan struktur kurikulum; struktur SMK, kokurikuler, ekstrakurikuler | [JDIH BPK — Permendikdasmen 13/2025](https://peraturan.bpk.go.id/Details/322506/permendikdasmen-no-13-tahun-2025) |
+| Kepmendikbudristek No. 244/M/2024 tentang Spektrum Keahlian | Bidang, program, dan konsentrasi keahlian SMK | [Dokumen spektrum](https://jdih.kemendikdasmen.go.id/sjdih/siperpu/dokumen/salinan/salinan_SALINAN%20KEPMEN%20244_M_2024.pdf) |
+| Panduan Pengembangan Kurikulum Satuan Pendidikan, Edisi Revisi 2025 | Perencanaan dan pengorganisasian KSP | [Panduan KSP 2025](https://kurikulum.kemendikdasmen.go.id/file/1755670818_manage_file.pdf) |
+
+## 2. Pembelajaran, asesmen, dan capaian pembelajaran
+
+| Referensi | Relevansi | Tautan |
+|---|---|---|
+| Panduan Pembelajaran dan Asesmen, Edisi Revisi 2025 | Asesmen formatif/sumatif, pengolahan, pelaporan, kenaikan kelas, kelulusan | [Panduan resmi 2025](https://kurikulum.kemendikdasmen.go.id/file/1755668120_manage_file.pdf) |
+| Keputusan Kepala BSKAP No. 046/H/KR/2025 | Capaian Pembelajaran lintas mata pelajaran | [Dokumen CP 046/2025](https://bpmpbabel.kemendikdasmen.go.id/PPID/wp-content/uploads/2025/07/KepKaBSKAP-046_2025-ttg-CP.pdf) |
+| Keputusan Kepala BKPDM No. 020 Tahun 2026 | Perubahan CP Pendidikan Agama dan Budi Pekerti | [Siaran pers resmi Kemendikdasmen, 23 Juni 2026](https://internal-portal.kemdikbud.go.id/siaran-pers/15636-capaian-pembelajaran-baru-telah-terbit-yang-berubah-hanya-mata-pelajaran-agama-dan-budi-pekerti) |
+
+## 3. Kokurikuler dan ekstrakurikuler
+
+| Referensi | Relevansi | Tautan |
+|---|---|---|
+| Permendikdasmen No. 13 Tahun 2025 | Penyesuaian bentuk kokurikuler dan ketentuan ekstrakurikuler | [JDIH BPK](https://peraturan.bpk.go.id/Details/322506/permendikdasmen-no-13-tahun-2025) |
+| Panduan Kokurikuler 2025 | Bentuk kegiatan, delapan dimensi profil lulusan, asesmen, dan pelaporan | [Panduan Kokurikuler 2025](https://kurikulum.kemendikdasmen.go.id/file/1753779343_manage_file.pdf) |
+| Keputusan Kepala BSKAP No. 058/H/KR/2025 tentang Alur Perkembangan Kompetensi | Delapan dimensi profil lulusan, subdimensi, dan tahapan Berkembang/Cakap/Mahir | [Dokumen resmi 058/H/KR/2025](https://kurikulum.kemendikdasmen.go.id/file/1759304686_manage_file.pdf) |
+
+## 4. Praktik Kerja Lapangan SMK
+
+| Referensi | Relevansi | Tautan |
+|---|---|---|
+| Panduan Praktik Kerja Lapangan sebagai Mata Pelajaran dalam Implementasi Kurikulum Merdeka, Edisi Revisi 2024 | Kedudukan PKL, perencanaan, pelaksanaan, pembimbing, asesmen, pelaporan | [Panduan PKL 2024](https://kurikulum.kemendikdasmen.go.id/file/1725502167_manage_file.pdf) |
+| Permendikdasmen No. 13 Tahun 2025 | Struktur alokasi PKL pada SMK | [JDIH BPK](https://peraturan.bpk.go.id/Details/322506/permendikdasmen-no-13-tahun-2025) |
+
+## 5. e-Rapor SMK resmi sebagai referensi pembanding
+
+| Referensi | Relevansi | Tautan |
+|---|---|---|
+| Portal e-Rapor SMK Direktorat SMK | Gambaran resmi aplikasi, panduan, dan fungsi | [Portal e-Rapor SMK](https://smk.kemendikdasmen.go.id/p/e-rapor-smk) |
+| Pembaruan e-Rapor SMK 2025.1, publikasi 17 April 2026 | Pembaruan fitur, proses administrator, PKL, rapor, backup/restore | [Pembaruan 2025.1](https://smk.kemendikdasmen.go.id/terbitan/pembaharuan-e-rapor-smk-versi-20251) |
+| Panduan e-Rapor SMK 2025.1 | Referensi alur admin, guru, wali kelas, PKL, kokurikuler, pencetakan | [Unduh panduan PDF](https://smk.kemendikdasmen.go.id/storage/publikasi/1776394973_Panduan%20Lengkap%20eRapor%20SMK%2020251.pdf) · [Halaman pembaruan resmi](https://smk.kemendikdasmen.go.id/terbitan/pembaharuan-e-rapor-smk-versi-20251) |
+
+## 6. Transkrip, SKL, dan pelindungan data
+
+| Referensi | Relevansi | Tautan |
+|---|---|---|
+| Kepmendikdasmen No. 177 Tahun 2026 | Pedoman penerbitan ijazah, transkrip nilai, dan surat keterangan | [Salinan Kepmen 177/2026](https://dindikbud.nttprov.go.id/wp-content/uploads/2026/06/SALINAN_KEPMEN_177_2026.pdf) |
+| UU No. 27 Tahun 2022 tentang Pelindungan Data Pribadi | Data siswa, data anak, identitas orang tua, dan pemrosesan data pribadi | [JDIH BPK — UU 27/2022](https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022) |
+
+## 7. Ketentuan pemakaian referensi
+
+1. Regulasi yang berlaku mengatasi keputusan desain produk jika terdapat konflik.
+2. Panduan resmi membantu interpretasi dan praktik, tetapi tidak menggantikan teks peraturan.
+3. Jangan mengubah contoh praktik menjadi kewajiban nasional tanpa dasar.
+4. Perubahan regulasi harus dicatat pada dokumen ini dan `decision-log.md`.
+5. Setiap item implementasi yang bergantung pada regulasi harus mencantumkan sumber dan tanggal pemeriksaan.
+6. Daftar mata pelajaran, fase, CP, struktur PKL, dan format dokumen harus diverifikasi terhadap versi resmi terbaru pada saat sekolah menggunakannya.
+
+## 8. Hal yang secara khusus harus dihindari
+
+- Menyebut ambang angka internal sekolah sebagai KKM nasional Kurikulum Merdeka.
+- Menganggap satu formula nilai rapor berlaku wajib secara nasional.
+- Menganggap nilai harian/STS/SAS sebagai komponen yang formatnya diwajibkan seragam untuk semua sekolah.
+- Menganggap aplikasi mandiri ini menggantikan Dapodik atau sistem pelaporan resmi.
+- Menganggap aplikasi dapat menerbitkan ijazah nasional.
