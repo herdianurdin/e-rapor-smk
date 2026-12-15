@@ -58,3 +58,40 @@ Pembaruan ini menyelesaikan dua keputusan produk PKL yang sebelumnya masih terbu
 2. **OQ-028 ditutup.** Administrator boleh membantu input skor/deskripsi PKL. Guru pembimbing tetap bertanggung jawab memeriksa bukti, melakukan pertimbangan pedagogis, memvalidasi, dan memfinalisasi penilaian. Perubahan oleh administrator wajib dicatat dalam audit log; koreksi setelah final dilakukan melalui prosedur revisi yang tercatat.
 
 Keputusan didokumentasikan pada `docs/pkl.md`, `docs/report-card.md`, `docs/decision-log.md`, `docs/OPEN-QUESTIONS.md`, dan `docs/product-scope.md`. Backlog `DISC-005` tetap In Progress karena alur beberapa tempat PKL untuk satu siswa (OQ-012) masih perlu diselesaikan.
+
+## Pembaruan keputusan PKL v0.2.3
+
+**Tanggal:** 14 Desember 2026
+
+OQ-012 ditutup berdasarkan persetujuan pemilik produk. Satu siswa memiliki satu rangkaian/periode PKL yang dapat memuat satu atau beberapa penempatan. Pola satu tempat sampai PKL selesai tetap menjadi pola sederhana/umum; sekolah yang membutuhkan dapat mencatat perpindahan siswa ke tempat lain dalam periode PKL yang sama.
+
+Ketentuan yang disepakati:
+1. Satu tempat dapat menampung beberapa siswa. Pola kelompok sekitar 1–3 siswa merupakan praktik umum, bukan batas maksimum yang dikunci aplikasi.
+2. Setiap penempatan memuat tempat/alamat, tanggal mulai dan selesai, pekerjaan/proyek, instruktur DUDI, guru pembimbing, dan siswa peserta.
+3. Beberapa penempatan untuk siswa yang sama berjalan berurutan; rentang tanggal tidak boleh tumpang tindih pada MVP. Penempatan siswa yang berbeda boleh berlangsung bersamaan.
+4. Bukti asesmen dicatat dengan konteks penempatan dan TP yang relevan. Guru pembimbing menetapkan satu skor akhir dan deskripsi untuk setiap TP dari keseluruhan bukti, tanpa rata-rata otomatis antar-tempat.
+5. Kehadiran dicatat per penempatan dan direkap untuk keseluruhan periode PKL. Rapor PKL menampilkan seluruh riwayat penempatan serta satu hasil akhir per TP.
+
+Dokumen yang diselaraskan: `README.md`, `PACKAGE-MANIFEST.json`, `docs/pkl.md`, `docs/product-scope.md`, `docs/decision-log.md`, `docs/OPEN-QUESTIONS.md`, `backlog/BACKLOG.md`, dan `backlog/items/DISC-005-pkl-design.md`.
+
+`DISC-005` ditandai **Done (kebutuhan produk)** karena seluruh pertanyaan PKL pada discovery telah diputuskan. Status ini tidak menyatakan bahwa desain teknis, implementasi, atau pengujian telah selesai.
+
+## Petunjuk penerapan v0.2.3
+
+1. Ekstrak ZIP ke folder sementara.
+2. Buka PowerShell pada root repository lokal `e-rapor-smk`.
+3. Jalankan `apply-update.ps1` dari folder hasil ekstraksi.
+4. Tinjau `git diff --check`, `git diff --stat`, dan seluruh `git diff` sebelum commit.
+5. Commit secara lokal setelah hasil pemeriksaan disetujui. Paket ini tidak mengubah GitHub secara langsung.
+
+## Commit yang disarankan
+
+`docs: finalize PKL multi-placement requirements v0.2.3`
+
+## Pembaruan keputusan PKL v0.2.4
+
+**Tanggal:** 15 Desember 2026
+
+Setiap siswa hanya memiliki satu guru pembimbing internal untuk seluruh periode PKL. Guru yang sama tetap bertanggung jawab ketika siswa menjalani beberapa penempatan secara berurutan. Instruktur DUDI dapat berbeda pada setiap tempat. Guru pembimbing internal memeriksa bukti dari seluruh penempatan, menetapkan satu skor dan deskripsi akhir per TP, serta memvalidasi dan memfinalisasi penilaian.
+
+Keputusan dicatat sebagai PKL-020 dan diselaraskan pada `README.md`, `PACKAGE-MANIFEST.json`, `backlog/BACKLOG.md`, `docs/pkl.md`, `docs/product-scope.md`, `docs/decision-log.md`, `docs/OPEN-QUESTIONS.md`, dan `backlog/items/DISC-005-pkl-design.md`.

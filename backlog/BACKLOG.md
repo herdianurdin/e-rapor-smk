@@ -1,7 +1,7 @@
 # Backlog Utama
 
-**Baseline kebutuhan:** 14 Desember 2026  
-**Fase saat ini:** Product Discovery & Requirements  
+**Baseline kebutuhan:** 15 Desember 2026
+**Fase saat ini:** Product Discovery & Requirements
 **Coding:** belum dimulai
 
 Status `Done` pada item discovery berarti kebutuhan produk telah dibahas, didokumentasikan, dan disetujui. Status tersebut tidak berarti implementasi atau pengujian teknis telah dilakukan.
@@ -14,7 +14,7 @@ Status `Done` pada item discovery berarti kebutuhan produk telah dibahas, didoku
 | DISC-002 | Finalisasi penilaian mapel, STS, SAS, formula, deskripsi, dan pembulatan | P0 | Blocked | OQ-002 |
 | DISC-003 | Finalisasi ambang internal dan indikator kenaikan kelas | P0 | Blocked | OQ-003, OQ-004, OQ-005 |
 | DISC-004 | Finalisasi kelulusan, SKL, dan transkrip | P0 | Blocked | OQ-006, OQ-007 |
-| DISC-005 | Finalisasi PKL, multi-penempatan, dan konsistensi keluaran Rapor PKL/rapor utama | P0 | In Progress | OQ-012 |
+| DISC-005 | Finalisasi kebutuhan PKL: periode, penempatan, asesmen, dan keluaran rapor | P0 | Done (kebutuhan produk) | — |
 | DISC-006 | Finalisasi kokurikuler dan hak koordinator/fasilitator | P0 | Done (kebutuhan produk) | — |
 | DISC-007 | Finalisasi siklus operasional sekolah dari awal tahun sampai arsip | P0 | In Progress | DISC-002 sampai DISC-005; OQ-015, OQ-016 |
 | DISC-008 | Finalisasi matriks hak akses dua jenis akun dan penugasan guru | P0 | Done (kebutuhan produk) | — |

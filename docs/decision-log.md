@@ -112,10 +112,15 @@ Dokumen ini menjadi referensi utama keputusan. Status diperbarui saat pengguna m
 | PKL-009 | Portal DUDI, GPS, portal siswa, dan jurnal digital kompleks di luar MVP | Disepakati sebagai batas MVP |
 | PKL-010 | Skor diinput per siswa untuk setiap TP dengan skala 0–100, dilengkapi deskripsi ketercapaian per TP | Acuan e-Rapor SMK 2025.1 |
 | PKL-011 | Rapor PKL memuat identitas, tempat/periode, instruktur/pembimbing, skor dan deskripsi per TP, catatan proses, rekap kehadiran, dan pengesahan | Acuan Panduan PKL 2024/e-Rapor SMK |
-| PKL-012 | Satu siswa dapat menjalani PKL di lebih dari satu tempat bila diperlukan untuk memenuhi lingkup kompetensi; detail pencatatan beberapa rencana/tempat masih terbuka | Acuan Panduan PKL 2024 |
+| PKL-012 | Satu peserta didik dapat melaksanakan PKL di lebih dari satu tempat untuk memenuhi lingkup kompetensi; seluruh penempatan berada dalam satu rangkaian/periode PKL siswa | Acuan Panduan PKL 2024; aturan pengelolaan disepakati pada PKL-016 s.d. PKL-020 |
 | PKL-013 | Panduan e-Rapor SMK 2025.1 mengizinkan administrator dan guru pembimbing yang ditugaskan melakukan input nilai PKL | Acuan panduan |
 | PKL-014 | Rapor utama menampilkan satu nilai numerik ringkas PKL (0–100) dan deskripsi singkat; guru pembimbing menetapkannya secara holistik berdasarkan capaian TP dan keseluruhan bukti asesmen, tanpa rata-rata otomatis | Disepakati sebagai kebijakan rancangan produk/sekolah; bukan formula nasional |
 | PKL-015 | Administrator boleh membantu input skor/deskripsi PKL; guru pembimbing tetap bertanggung jawab atas pemeriksaan bukti, pertimbangan pedagogis, validasi akhir, dan penyelesaian penilaian. Perubahan oleh administrator wajib tercatat pada audit log; koreksi setelah final melalui prosedur revisi | Disepakati |
+| PKL-016 | Setiap siswa memiliki satu rangkaian/periode PKL yang dapat berisi satu atau beberapa penempatan. Satu tempat dapat menampung beberapa siswa; jumlah 1–3 siswa merupakan pola umum, bukan batas maksimum aplikasi. Setiap penempatan mencatat tempat/alamat, tanggal, pekerjaan/proyek, instruktur DUDI, guru pembimbing, dan siswa peserta. | Disepakati |
+| PKL-017 | Beberapa penempatan seorang siswa dalam satu periode PKL dijalankan berurutan; rentang tanggal penempatan untuk siswa yang sama tidak boleh tumpang tindih pada MVP. Penempatan siswa lain dapat berlangsung bersamaan. | Disepakati |
+| PKL-018 | Bukti asesmen disimpan dengan konteks penempatan dan TP yang relevan. Guru pembimbing menetapkan satu skor akhir (0–100) dan deskripsi untuk setiap TP per siswa berdasarkan keseluruhan bukti dari seluruh penempatan; sistem tidak menghitung rata-rata antar-tempat secara otomatis. | Disepakati |
+| PKL-019 | Kehadiran dicatat per penempatan dan direkap untuk keseluruhan periode PKL siswa. Rapor PKL menampilkan seluruh penempatan secara berurutan serta satu hasil akhir per TP. | Disepakati |
+| PKL-020 | Setiap siswa hanya memiliki satu guru pembimbing internal untuk seluruh periode PKL. Guru yang sama tetap bertanggung jawab pada semua penempatan siswa tersebut, memeriksa bukti lintas tempat, menetapkan hasil akhir per TP, dan memfinalisasi penilaian. | Disepakati |
 
 ## G. Periode, kenaikan, kelulusan, dan transkrip
 

@@ -1,8 +1,8 @@
 # Cakupan Produk Awal
 
-**Status:** rancangan cakupan MVP  
-**Versi dokumen:** 0.2.2
-**Pembaruan:** 14 Desember 2026
+**Status:** rancangan cakupan MVP
+**Versi dokumen:** 0.2.4
+**Pembaruan:** 15 Desember 2026
 
 ## 1. Dalam cakupan MVP
 
@@ -30,9 +30,11 @@
 - PDF per siswa; PDF gabungan per kelas masih perlu keputusan final.
 - Ekstrakurikuler dengan predikat dan deskripsi.
 - Kokurikuler dengan delapan dimensi profil lulusan dan satu deskripsi gabungan per siswa per semester.
-- PKL sebagai mata pelajaran dengan asesmen berbasis TP dan Rapor PKL terperinci: skor 0–100 dan deskripsi per TP, catatan pembimbing/instruktur, serta kehadiran.
-- Penilaian instruktur DUDI, laporan, dan presentasi menjadi bukti asesmen; tidak dirata-ratakan sebagai tiga nilai akhir terpisah.
-- Rapor semester utama menampilkan satu nilai numerik ringkas PKL yang ditetapkan secara holistik oleh guru pembimbing berdasarkan capaian TP dan keseluruhan bukti asesmen; tidak dihitung otomatis dengan formula rata-rata.
+- PKL sebagai mata pelajaran dengan satu rangkaian/periode per siswa dan satu atau beberapa penempatan; satu tempat dapat menampung beberapa siswa.
+- Penempatan PKL mencatat tempat, tanggal, pekerjaan/proyek, instruktur DUDI, guru pembimbing, dan siswa peserta. Beberapa penempatan siswa yang sama berjalan berurutan dan tidak tumpang tindih pada MVP. Setiap siswa hanya memiliki satu guru pembimbing internal yang sama untuk seluruh periode dan semua penempatannya.
+- Bukti asesmen dicatat dengan konteks tempat penempatan dan TP yang relevan. Guru menetapkan satu skor akhir 0–100 dan deskripsi untuk setiap TP berdasarkan keseluruhan bukti dari semua penempatan; tidak ada rata-rata otomatis antar-tempat atau instrumen.
+- Rapor PKL terperinci menampilkan seluruh penempatan secara berurutan, hasil akhir per TP, catatan pembimbing/instruktur, serta rekap kehadiran per penempatan dan total periode.
+- Rapor semester utama menampilkan satu nilai ringkas PKL yang ditetapkan secara holistik oleh guru pembimbing, bukan hasil rata-rata otomatis.
 - Administrator boleh membantu input skor/deskripsi PKL, tetapi guru pembimbing bertanggung jawab memeriksa bukti dan melakukan validasi akhir. Perubahan administrator dicatat pada audit log.
 
 ### D. Akhir tahun dan kelulusan

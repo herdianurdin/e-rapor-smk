@@ -13,13 +13,11 @@ Dokumen ini hanya memuat hal yang benar-benar belum diputuskan atau memerlukan v
 | OQ-006 | Bagaimana rumus nilai transkrip untuk setiap mapel jika terdapat beberapa nilai semester? | Validitas transkrip |
 | OQ-007 | Bagaimana format transkrip resmi yang berlaku diterapkan untuk SMK dan kurikulum sasaran? | Dokumen kelulusan |
 
-
 ## Prioritas menengah
 
 | ID | Pertanyaan | Dampak |
 |---|---|---|
 | OQ-011 | Daftar predikat ekstrakurikuler final apa yang digunakan sekolah? | Konsistensi rapor |
-| OQ-012 | Bagaimana alur dan pencatatan satu siswa yang menjalani PKL di beberapa tempat/rencana dalam satu periode, termasuk pemetaan bukti dan capaian TP lintas tempat? | Kelompok, perencanaan, dan rekap asesmen PKL |
 | OQ-013 | Apakah PDF gabungan per kelas wajib pada MVP atau PDF per siswa cukup untuk tahap awal? | Kebutuhan cetak |
 | OQ-014 | Apakah titimangsa rapor berlaku sama untuk seluruh sekolah atau dapat berbeda per rombel? | Pengaturan tanggal rapor |
 | OQ-015 | Siapa yang menyetujui koreksi setelah rapor terbit dan kapan versi baru boleh diterbitkan? | Audit dan integritas arsip |
@@ -61,6 +59,9 @@ Dokumen ini hanya memuat hal yang benar-benar belum diputuskan atau memerlukan v
 - Nilai PKL dicatat per TP dengan skala 0–100 dan deskripsi; Rapor PKL juga mencakup catatan dan kehadiran.
 - Instruktur DUDI tidak memiliki akun pada MVP; guru pembimbing memasukkan informasi asesmen dari instruktur. Administrator boleh membantu input skor/deskripsi PKL, sedangkan guru pembimbing memvalidasi dan menyelesaikan penilaian; perubahan administrator tercatat dalam audit log.
 - Rapor utama menampilkan satu nilai ringkasan PKL yang ditetapkan secara holistik oleh guru pembimbing tanpa perhitungan rata-rata otomatis; Rapor PKL tetap memuat skor dan deskripsi per TP.
+- Satu siswa memiliki satu rangkaian/periode PKL dengan satu atau beberapa penempatan. Beberapa penempatan siswa yang sama berlangsung berurutan dan tidak tumpang tindih pada MVP; satu tempat dapat menampung beberapa siswa. Satu guru pembimbing internal yang sama bertanggung jawab atas seluruh penempatan siswa tersebut.
+- Bukti asesmen dicatat dengan konteks penempatan dan TP yang relevan; guru pembimbing menetapkan satu skor dan deskripsi final untuk setiap TP berdasarkan keseluruhan bukti dari semua penempatan.
+- Kehadiran dicatat per penempatan dan direkap untuk keseluruhan periode PKL.
 - Penerbitan rapor dapat dilakukan administrator dan wali kelas sesuai cakupan.
 - KHS sementara dikeluarkan dari MVP.
 - Kokurikuler memiliki satu koordinator penanggung jawab dan dapat memiliki beberapa fasilitator; koordinator memeriksa/menggabungkan hasil.
@@ -74,6 +75,7 @@ Dokumen ini hanya memuat hal yang benar-benar belum diputuskan atau memerlukan v
 | OQ-008 | Ditutup dan keputusan lama digantikan | Nilai DUDI, laporan, dan presentasi bukan tiga komponen nilai akhir yang wajib dihitung rata-rata. Ketiganya merupakan instrumen/bukti asesmen akhir untuk menilai ketercapaian TP berdasarkan keseluruhan bukti. |
 | OQ-009 | Ditutup | Penilaian direkam pada tiap TP untuk setiap siswa dengan skor 0–100 dan deskripsi ketercapaian. Nilai per TP ditetapkan berdasarkan bukti asesmen awal, proses, dan akhir; tidak dihitung otomatis dari rata-rata tiga instrumen. |
 | OQ-010 | Ditutup | Satu koordinator bertanggung jawab pada kegiatan/kelompok; beberapa fasilitator dapat mencatat pengamatan/penilaian. Koordinator memeriksa, mengoreksi, menggabungkan, dan menyelesaikan deskripsi akhir. |
+| OQ-012 | Ditutup | Satu siswa memiliki satu rangkaian/periode PKL dengan satu atau beberapa penempatan. Satu tempat dapat menampung beberapa siswa; kelompok 1–3 siswa merupakan pola umum, bukan batas aplikasi. Beberapa penempatan siswa yang sama berlangsung berurutan dan tidak tumpang tindih pada MVP. Bukti dicatat berdasarkan penempatan dan TP; guru menetapkan satu hasil akhir per TP. Kehadiran dicatat per penempatan dan direkap untuk seluruh periode. Setiap siswa memiliki satu guru pembimbing internal yang sama pada seluruh penempatan dalam periode tersebut. |
 | OQ-017 | Ditutup | Hanya satu semester berstatus Aktif pada satu waktu; semester berikutnya dapat disiapkan sebelum diaktifkan. |
 | OQ-019 | Ditutup sebagai rekomendasi | Disarankan backup harian otomatis bila server mendukung, serta backup manual kapan saja dan sebelum pembaruan/perubahan besar. Bukan jadwal wajib untuk setiap sekolah. |
 | OQ-020 | Ditutup sebagai rekomendasi | Disarankan satu salinan di luar server, enkripsi, pemeriksaan integritas, dan uji restore berkala. Retensi awal 7 harian, 4 mingguan, 3 bulanan hanya titik awal yang dapat disesuaikan. |
@@ -81,6 +83,6 @@ Dokumen ini hanya memuat hal yang benar-benar belum diputuskan atau memerlukan v
 | OQ-027 | Ditutup | Rapor utama menampilkan satu nilai ringkasan PKL (0–100) dan deskripsi singkat yang ditetapkan secara holistik oleh guru pembimbing berdasarkan capaian TP serta bukti asesmen. Tidak ada rata-rata otomatis TP atau instrumen. Rapor PKL terperinci tetap menampilkan nilai/deskripsi per TP. Ini kebijakan rancangan produk/sekolah, bukan formula nasional. |
 | OQ-028 | Ditutup | Administrator boleh membantu input skor/deskripsi PKL. Guru pembimbing tetap bertanggung jawab atas pemeriksaan bukti, pertimbangan pedagogis, validasi akhir, dan penyelesaian penilaian. Perubahan administrator wajib tercatat dalam audit log; koreksi setelah final melalui prosedur revisi. |
 
-## Catatan acuan untuk pertanyaan yang tersisa
+## Catatan acuan untuk keputusan PKL
 
-Panduan PKL Edisi Revisi 2024 memperbolehkan pelaksanaan PKL di lebih dari satu tempat untuk memenuhi lingkup kompetensi. Karena itu, pertanyaan OQ-012 bukan lagi apakah beberapa tempat diperbolehkan, melainkan bagaimana aplikasi mencatat beberapa rencana/tempat dan menggabungkan bukti capaian TP.
+Panduan PKL Edisi Revisi 2024 memperbolehkan pelaksanaan PKL di lebih dari satu tempat untuk memenuhi lingkup kompetensi. Keputusan produk OQ-012 menetapkan satu periode PKL per siswa dengan beberapa penempatan yang dapat dikelola berurutan; implementasi teknis dan rincian antarmuka dibahas pada tahap desain berikutnya.
