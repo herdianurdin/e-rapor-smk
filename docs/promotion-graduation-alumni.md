@@ -55,24 +55,37 @@ Indikator tidak menetapkan kelulusan otomatis. Keputusan kelulusan ditetapkan sa
 
 ## 3. SKL
 
-Aplikasi direncanakan mendukung pembuatan dan pencetakan Surat Keterangan Lulus setelah keputusan kelulusan disahkan. Format harus diverifikasi terhadap pedoman penerbitan dokumen kelulusan yang berlaku.
+Surat Keterangan Lulus diterbitkan pada tanggal penetapan kelulusan dan bersifat sementara sampai ijazah diterbitkan. SKL sekurang-kurangnya memuat identitas peserta didik dan nilai rata-rata peserta didik yang sama dengan nilai rata-rata yang akan dicantumkan dalam transkrip nilai. Jika satuan pendidikan berstatus “Tidak Terakreditasi”, SKL ditandatangani oleh kepala satuan pendidikan asal peserta didik. Aplikasi dapat membantu menyiapkan data dan draf SKL; penentuan penandatangan dan penerbitan final mengikuti status satuan pendidikan, ketentuan resmi, dan keputusan pihak berwenang.
 
 ## 4. Transkrip nilai
 
-### Pengisian otomatis
+Kepmendikdasmen Nomor 177 Tahun 2026, Lampiran II, menjadi acuan penerbitan Transkrip Nilai. Lampiran tersebut merujuk Permendikbudristek Nomor 21 Tahun 2022 untuk ketentuan penulisan nilai. Ketentuan yang harus tercermin dalam kebutuhan produk:
 
-Sistem terlebih dahulu mengumpulkan riwayat nilai akademik siswa dari semester sebelumnya. Data yang tersedia dan memenuhi pemetaan transkrip diisi otomatis.
+- Transkrip diterbitkan oleh satuan pendidikan tempat peserta didik terdaftar dan ditetapkan lulus.
+- Transkrip memuat mata pelajaran dan nilai yang diperoleh peserta didik.
+- Daftar mata pelajaran mengikuti kurikulum yang berlaku; informasi pada transkrip disesuaikan dengan informasi yang tertulis pada ijazah.
+- Nilai setiap mata pelajaran ditulis pada skala 0–100 dengan pembulatan dua angka di belakang koma. Contoh pada pedoman: 72,495 menjadi 72,50 dan 85,754 menjadi 85,75.
+- Foto peserta didik dapat dibubuhkan pada transkrip; foto bukan elemen wajib.
+- Transkrip ditandatangani kepala satuan pendidikan tempat peserta didik terdaftar dan ditetapkan lulus. Tanda tangan dapat basah atau elektronik tersertifikasi; tanda tangan basah disertai stempel satuan pendidikan yang mengenai tanda tangan.
+- Jika jabatan kepala satuan pendidikan definitif kosong, penandatanganan dilakukan pelaksana tugas sesuai ketentuan; tulisan “Plt.” tidak wajib dicantumkan pada bagian jabatan.
+- Identitas kepala satuan pendidikan ASN mencantumkan NIP; untuk kepala satuan pendidikan non-ASN diisi tanda hubung (-).
+- Kertas cetak A4 atau F4, putih, minimal 80 gsm, dan menggunakan format isian yang ditetapkan Kementerian.
+- Perbaikan transkrip karena kesalahan penulisan harus mencantumkan keterangan kesalahan dan hasil perbaikan.
+- Penerbitan ulang dilakukan untuk transkrip yang rusak/hilang sesuai kondisi yang ditetapkan pedoman dan harus mencantumkan keterangan penerbitan ulang.
+- Satuan pendidikan menyerahkan transkrip kepada peserta didik sesuai jadwal yang ditetapkan. Jika transkrip memakai tanda tangan elektronik tersertifikasi, satuan pendidikan juga menyerahkan salinan digital/soft copy kepada peserta didik.
 
-### Pelengkapan manual
+Aplikasi dirancang untuk menyiapkan data, melakukan prapengisian yang dapat ditelusuri, serta mendukung proses administrasi sekolah. Keluaran akhir wajib menggunakan format isian yang ditetapkan Kementerian; jangan menganggap template bebas buatan aplikasi otomatis menggantikan format tersebut. Penyerahan transkrip dan salinan digital adalah prosedur satuan pendidikan; MVP tidak mengasumsikan akun/portal siswa atau distribusi otomatis oleh aplikasi.
 
-- Nilai/mata pelajaran yang tidak ditemukan atau tidak lengkap ditandai.
-- Administrator dapat melengkapi secara manual.
-- Sumber nilai (otomatis atau manual) harus dapat ditelusuri.
+### Pengisian otomatis dan pelengkapan manual
+
+- Sistem mengumpulkan riwayat nilai akademik yang tersedia dan relevan.
+- Nilai/mata pelajaran yang tidak ditemukan atau tidak lengkap ditandai, bukan diisi nol.
+- Administrator dapat melengkapi data secara manual; sumber nilai (otomatis atau manual) harus dapat ditelusuri.
 - Transkrip harus diverifikasi sebelum diterbitkan.
+- Formula untuk menghasilkan satu nilai transkrip per mata pelajaran jika terdapat beberapa nilai semester, serta formula rata-rata peserta didik yang harus sama pada transkrip dan SKL, masih perlu diputuskan (OQ-006).
+- Pemetaan data mapel sekolah ke daftar kurikulum dan format isian resmi Kementerian masih perlu diperjelas (OQ-007).
 
-Jangan mengisi nilai kosong dengan nol atau menghitung rata-rata historis tanpa aturan agregasi yang disetujui.
-
-Kepmen Mendikdasmen No. 177 Tahun 2026 menjadi acuan format dan tata kelola transkrip. Pemetaan nilai historis, mata pelajaran yang dicantumkan, dan penyesuaian terhadap format resmi harus divalidasi lebih lanjut.
+Jangan menyimpulkan formula rata-rata historis dari ketentuan pembulatan dua desimal. Ketentuan skala/pembulatan nilai tiap mata pelajaran berbeda dari keputusan tentang cara menggabungkan nilai lintas semester.
 
 ## 5. Ijazah
 
@@ -98,6 +111,5 @@ Siswa pindah atau keluar tidak otomatis menjadi alumni.
 - Detail indikator kenaikan kelas dan bobot/level peringatan.
 - Status dan syarat “naik bersyarat”.
 - Kriteria final kelulusan sekolah.
-- Format SKL yang akan digunakan.
-- Mapping setiap mata pelajaran dan nilai ke transkrip resmi.
-- Apakah transkrip memuat nilai rata-rata tertentu dan bagaimana menghitungnya.
+- Formula pemetaan nilai transkrip per mata pelajaran jika terdapat beberapa nilai semester (OQ-006).
+- Pemetaan data mata pelajaran sekolah ke daftar kurikulum dan format isian resmi transkrip yang ditetapkan Kementerian (OQ-007).

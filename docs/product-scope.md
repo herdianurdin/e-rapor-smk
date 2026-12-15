@@ -1,7 +1,7 @@
 # Cakupan Produk Awal
 
 **Status:** rancangan cakupan MVP
-**Versi dokumen:** 0.2.4
+**Versi dokumen:** 0.2.5
 **Pembaruan:** 15 Desember 2026
 
 ## 1. Dalam cakupan MVP
@@ -40,7 +40,8 @@
 ### D. Akhir tahun dan kelulusan
 - Indikator kenaikan kelas dan keputusan sekolah.
 - Penetapan kelulusan kelas XII oleh sekolah.
-- SKL dan transkrip mengikuti pedoman resmi setelah format divalidasi.
+- SKL dan transkrip mengikuti pedoman resmi; transkrip mencantumkan daftar mata pelajaran sesuai kurikulum dan nilai tiap mapel pada skala 0–100 dengan pembulatan dua desimal.
+- Prapengisian data transkrip dari riwayat nilai dan pelengkapan manual dengan jejak sumber.
 - Data alumni dan riwayat akademik.
 
 ### E. Operasional dan akses

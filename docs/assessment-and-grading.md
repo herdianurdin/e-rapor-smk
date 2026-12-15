@@ -113,7 +113,7 @@ Administrator juga dapat menentukan jumlah mapel di bawah ambang yang memicu ind
 
 ## 10. Hal yang masih terbuka
 
-- Aturan pembulatan dan presisi nilai akhir.
-- Penanganan hasil akhir jika salah satu komponen aktif belum memiliki nilai.
-- Mekanisme pemilihan TP untuk deskripsi otomatis.
-- Apakah ambang internal diterapkan pada seluruh mapel atau ada pengecualian yang dibutuhkan sekolah.
+- **OQ-002:** aturan pembulatan dan presisi nilai akhir serta presisi penyimpanan.
+- **OQ-029:** perilaku nilai rapor ketika satu atau lebih komponen aktif RTP, STS, atau SAS belum memiliki nilai, termasuk syarat status lengkap dan finalisasi.
+- **OQ-030:** kriteria pemilihan TP/capaian untuk membentuk deskripsi otomatis, termasuk kondisi beberapa TP memiliki capaian berbeda.
+- **OQ-003:** apakah ambang internal diterapkan pada seluruh mapel atau ada pengecualian yang dibutuhkan sekolah.

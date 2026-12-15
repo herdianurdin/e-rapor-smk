@@ -59,7 +59,7 @@ Dashboard tidak perlu menampilkan seluruh data rinci. Setiap indikator idealnya 
 
 ## 6. Dashboard tugas tambahan
 
-Pembina ekstrakurikuler melihat progres kelengkapan predikat dan deskripsi peserta. Koordinator/fasilitator kokurikuler melihat progres kelompok, kegiatan, dan dimensi profil lulusan. Pembimbing PKL melihat kelengkapan tiga komponen akhir yang telah disepakati dan data siswa/kelompok bimbingannya.
+Pembina ekstrakurikuler melihat progres kelengkapan predikat dan deskripsi peserta. Koordinator kokurikuler melihat progres kelompok, kegiatan, dimensi profil lulusan, serta masukan fasilitator yang belum diperiksa. Fasilitator melihat kegiatan dan peserta yang ditugaskan serta status pengiriman pengamatan/penilaiannya. Pembimbing PKL melihat progres penempatan, bukti asesmen per TP, status finalisasi tiap TP, serta kehadiran per penempatan dan total periode.
 
 ## 7. Visualisasi lintas modul
 
@@ -71,9 +71,11 @@ Pembina ekstrakurikuler melihat progres kelengkapan predikat dan deskripsi peser
 | Wali kelas | Matriks kelengkapan rapor | Tabel siswa × bagian rapor |
 | Ekstrakurikuler | Progres peserta yang sudah dinilai | Daftar peserta dan hasil |
 | Kokurikuler | Progres asesmen per kelompok/dimensi | Tabel kelompok dan catatan |
-| PKL | Perbandingan tiga komponen nilai akhir | Daftar siswa, komponen, dan bukti |
+| PKL | Progres penempatan dan kelengkapan bukti asesmen per TP | Daftar siswa, penempatan, bukti per TP, hasil final, dan kehadiran |
 | Kenaikan kelas | Indikator jumlah mapel di bawah ambang | Daftar siswa untuk rapat; bukan keputusan otomatis |
 | Penerbitan rapor | Siap, terbit, perlu koreksi | Daftar versi rapor |
+
+Dashboard PKL tidak membandingkan nilai DUDI, laporan, dan presentasi sebagai tiga komponen nilai akhir. Ketiganya merupakan jenis bukti/instrumen yang dapat ditelusuri untuk menilai ketercapaian TP.
 
 Data kehadiran MVP adalah rekap total sakit/izin/alpa per semester; karena itu jangan membuat grafik tren harian/bulanan yang tidak didukung data.
 

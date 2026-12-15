@@ -1,6 +1,6 @@
 # Referensi Regulasi dan Panduan
 
-**Tanggal pemeriksaan referensi:** 14 Desember 2026  
+**Tanggal pemeriksaan referensi:** 15 Desember 2026
 **Catatan:** daftar ini adalah referensi awal, bukan pendapat hukum atau jaminan bahwa semua dokumen telah mencakup seluruh perubahan regulasi. Status dan ketentuan harus diperiksa ulang sebelum implementasi dan sebelum aplikasi digunakan sekolah.
 
 ## 1. Kurikulum dan struktur SMK
@@ -48,7 +48,22 @@
 | Referensi | Relevansi | Tautan |
 |---|---|---|
 | Kepmendikdasmen No. 177 Tahun 2026 | Pedoman penerbitan ijazah, transkrip nilai, dan surat keterangan | [Salinan Kepmen 177/2026](https://dindikbud.nttprov.go.id/wp-content/uploads/2026/06/SALINAN_KEPMEN_177_2026.pdf) |
+| Permendikbudristek No. 21 Tahun 2022 | Standar Penilaian Pendidikan; secara eksplisit dirujuk oleh Kepmendikdasmen 177/2026 Lampiran II huruf B angka 5 untuk penulisan nilai pada transkrip. Status tercatat **Berlaku** pada JDIH BPK ketika diperiksa 15 Desember 2026. | [JDIH BPK — Permendikbudristek 21/2022](https://peraturan.bpk.go.id/Details/224425/permendikbudriset-no-21-tahun-2022) |
 | UU No. 27 Tahun 2022 tentang Pelindungan Data Pribadi | Data siswa, data anak, identitas orang tua, dan pemrosesan data pribadi | [JDIH BPK — UU 27/2022](https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022) |
+
+**Pemeriksaan ulang khusus 15 Desember 2026 — Kepmendikdasmen No. 177 Tahun 2026, Lampiran II:**
+- Transkrip diterbitkan oleh satuan pendidikan tempat peserta didik terdaftar dan ditetapkan lulus.
+- Daftar mata pelajaran mengikuti kurikulum yang berlaku dan muatan informasi transkrip mengikuti informasi pada ijazah.
+- Penulisan nilai mengikuti Permendikbudristek No. 21 Tahun 2022; nilai setiap mata pelajaran pada transkrip ditulis pada skala 0–100 dengan pembulatan dua angka di belakang koma.
+- Foto peserta didik boleh dicantumkan pada transkrip; ketentuan ini tidak menjadikannya elemen wajib.
+- Transkrip ditandatangani kepala satuan pendidikan tempat peserta didik terdaftar dan ditetapkan lulus. Tanda tangan dapat basah atau elektronik tersertifikasi; tanda tangan basah disertai stempel yang mengenai tanda tangan. Jika jabatan kepala satuan pendidikan definitif kosong, penandatanganan dilakukan pelaksana tugas sesuai ketentuan, tanpa keharusan mencantumkan tulisan “Plt.” pada jabatan.
+- Identitas kepala satuan pendidikan ASN mencantumkan NIP; untuk non-ASN digunakan tanda setrip (-).
+- Transkrip diserahkan kepada peserta didik sesuai jadwal yang ditetapkan satuan pendidikan. Jika menggunakan tanda tangan elektronik tersertifikasi, satuan pendidikan juga menyerahkan salinan digital/soft copy transkrip.
+- Kertas cetak A4 atau F4, putih, minimal 80 gsm, dan format mengikuti isian yang ditetapkan Kementerian.
+- Perbaikan dan penerbitan ulang transkrip memiliki prosedur dan keterangan tersendiri.
+- SKL diterbitkan pada tanggal penetapan kelulusan, bersifat sementara sampai ijazah terbit, dan sekurang-kurangnya memuat identitas peserta didik serta nilai rata-rata yang sama dengan nilai rata-rata dalam transkrip. Jika satuan pendidikan berstatus “Tidak Terakreditasi”, SKL ditandatangani kepala satuan pendidikan asal peserta didik.
+
+Kewajiban penyerahan transkrip dan salinan digital merupakan prosedur satuan pendidikan. Dokumen kebutuhan produk tidak mengasumsikan adanya akun/portal siswa atau distribusi otomatis oleh aplikasi. Ketentuan di atas bukan formula untuk mengagregasi nilai dari beberapa semester. Penentuan nilai transkrip per mapel dan rata-rata yang disamakan dengan SKL tetap menjadi pertanyaan OQ-006. Contoh format isian resmi Kementerian perlu diperoleh dan diverifikasi kembali saat spesifikasi keluaran transkrip disusun.
 
 ## 7. Ketentuan pemakaian referensi
 

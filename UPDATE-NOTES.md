@@ -66,6 +66,7 @@ Keputusan didokumentasikan pada `docs/pkl.md`, `docs/report-card.md`, `docs/deci
 OQ-012 ditutup berdasarkan persetujuan pemilik produk. Satu siswa memiliki satu rangkaian/periode PKL yang dapat memuat satu atau beberapa penempatan. Pola satu tempat sampai PKL selesai tetap menjadi pola sederhana/umum; sekolah yang membutuhkan dapat mencatat perpindahan siswa ke tempat lain dalam periode PKL yang sama.
 
 Ketentuan yang disepakati:
+
 1. Satu tempat dapat menampung beberapa siswa. Pola kelompok sekitar 1–3 siswa merupakan praktik umum, bukan batas maksimum yang dikunci aplikasi.
 2. Setiap penempatan memuat tempat/alamat, tanggal mulai dan selesai, pekerjaan/proyek, instruktur DUDI, guru pembimbing, dan siswa peserta.
 3. Beberapa penempatan untuk siswa yang sama berjalan berurutan; rentang tanggal tidak boleh tumpang tindih pada MVP. Penempatan siswa yang berbeda boleh berlangsung bersamaan.
@@ -95,3 +96,70 @@ Dokumen yang diselaraskan: `README.md`, `PACKAGE-MANIFEST.json`, `docs/pkl.md`, 
 Setiap siswa hanya memiliki satu guru pembimbing internal untuk seluruh periode PKL. Guru yang sama tetap bertanggung jawab ketika siswa menjalani beberapa penempatan secara berurutan. Instruktur DUDI dapat berbeda pada setiap tempat. Guru pembimbing internal memeriksa bukti dari seluruh penempatan, menetapkan satu skor dan deskripsi akhir per TP, serta memvalidasi dan memfinalisasi penilaian.
 
 Keputusan dicatat sebagai PKL-020 dan diselaraskan pada `README.md`, `PACKAGE-MANIFEST.json`, `backlog/BACKLOG.md`, `docs/pkl.md`, `docs/product-scope.md`, `docs/decision-log.md`, `docs/OPEN-QUESTIONS.md`, dan `backlog/items/DISC-005-pkl-design.md`.
+
+## Pembaruan dokumentasi dan backlog v0.2.5
+
+**Tanggal:** 15 Desember 2026
+
+Paket ini menindaklanjuti audit DISC-009 atas baseline remote v0.2.4 (commit `3131b78233744e1e978f19cc14a399f32ef8e258`).
+
+Perubahan:
+
+1. Mengganti deskripsi dashboard PKL tiga komponen dengan progres penempatan, bukti asesmen per TP, status hasil final TP, dan kehadiran.
+2. Menyelaraskan batas akses koordinator/fasilitator kokurikuler dengan keputusan CO-005 dan OQ-010.
+3. Menyelaraskan isi Rapor PKL dengan seluruh penempatan dan satu guru pembimbing internal yang sama untuk setiap siswa.
+4. Menjaga cakupan titimangsa tetap terbuka sesuai OQ-014, tanpa mengunci per sekolah atau per rombel.
+5. Menambahkan OQ-029 (nilai saat komponen aktif belum lengkap) dan OQ-030 (pemilihan TP untuk deskripsi otomatis), lalu menghubungkannya ke DISC-002.
+6. Memetakan ketentuan transkrip dan SKL berdasarkan Kepmendikdasmen 177/2026; formula agregasi nilai lintas semester tetap terbuka (OQ-006).
+7. Menyelaraskan status DISC-007, DATA-001, dan OPS-001 serta menambahkan detail backlog agar dependensi dapat ditelusuri.
+8. Menambahkan DOC-001 untuk remediation dokumentasi dan GOV-001 untuk tindakan manual visibilitas repository/lisensi.
+
+Repository remote masih Public pada saat paket dibuat. GOV-001 tetap Blocked sampai pemilik mengubah visibilitas bila kebijakan proprietary dipertahankan dan mengisi nama pemegang hak cipta yang benar.
+
+Paket memuat overlay untuk file yang tercantum dalam `PATCH-NOTES.md`. Tidak ada source code, pengaturan GitHub, commit, atau push yang dilakukan.
+
+**Commit lokal yang disarankan setelah pemeriksaan:**
+`docs: align product requirements and backlog after DISC-009 audit v0.2.5`
+
+## Pembaruan dokumentasi dan backlog v0.2.6
+
+**Tanggal:** 15 Desember 2026
+
+Paket ini menindaklanjuti pemeriksaan sumber asli overlay v0.2.5, hasil `git grep` pada repository lengkap, dan verifikasi ulang ketentuan transkrip/SKL.
+
+Perubahan:
+
+1. Menempatkan OQ-029 dan OQ-030 di bagian prioritas tinggi karena keduanya merupakan dependensi P0 DISC-002.
+2. Memperjelas OQ-006: pertanyaan mencakup nilai transkrip per mata pelajaran ketika tersedia nilai beberapa semester serta perhitungan rata-rata peserta didik yang harus sama pada transkrip dan SKL.
+3. Menambahkan Permendikbudristek Nomor 21 Tahun 2022 sebagai acuan penulisan nilai pada transkrip, sesuai rujukan eksplisit Kepmendikdasmen 177/2026 Lampiran II huruf B angka 5. Status peraturan tercatat Berlaku pada JDIH BPK saat diperiksa 15 Desember 2026.
+4. Melengkapi ketentuan transkrip: foto bersifat opsional; transkrip diserahkan sesuai jadwal satuan pendidikan; salinan digital/soft copy juga diserahkan ketika menggunakan tanda tangan elektronik tersertifikasi; dan pelaksana tugas dapat menandatangani ketika jabatan kepala sekolah definitif kosong sesuai ketentuan.
+5. Melengkapi ketentuan SKL bahwa untuk satuan pendidikan berstatus Tidak Terakreditasi, SKL ditandatangani kepala satuan pendidikan asal peserta didik.
+6. Menegaskan bahwa penyerahan dokumen merupakan prosedur satuan pendidikan; kebutuhan produk tidak mengasumsikan portal siswa atau distribusi otomatis aplikasi.
+7. Mengubah DOC-001 menjadi In Progress karena remediasi dokumentasi masih menunggu verifikasi akhir lintas repository.
+8. Memperjelas bahwa dependensi DISC-009 merupakan prasyarat penutupan/finalisasi audit, bukan larangan untuk memulai dan melakukan audit secara bertahap.
+
+Tidak ada formula nilai lintas semester atau formula rata-rata transkrip/SKL yang ditetapkan dalam paket ini. Tidak ada perubahan implementasi, arsitektur, database, framework, API, pengaturan GitHub, commit, atau push.
+
+**Commit lokal yang disarankan setelah seluruh pemeriksaan dan persetujuan:**
+`docs: complete transcript requirements and audit remediation v0.2.6`
+
+
+## Penutupan DOC-001 dan verifikasi dokumentasi v0.2.7
+
+**Tanggal:** 15 Desember 2026
+
+DOC-001 ditutup sebagai `Done (remediasi dokumentasi)` setelah overlay v0.2.6 dan hotfix struktur tabel backlog diterapkan serta diverifikasi pada repository lokal.
+
+Hasil verifikasi yang dicatat:
+
+1. `git diff --check` tidak menemukan trailing whitespace; peringatan LF/CRLF Windows tidak dianggap sebagai kegagalan.
+2. Pencarian istilah model PKL lama hanya menemukan catatan historis OQ-008 dan kalimat yang secara eksplisit menolak model tiga nilai akhir pada dashboard.
+3. Pemindaian seluruh file Markdown menghasilkan 30 OQ terdaftar dan tidak menemukan referensi OQ yang tidak dikenal.
+4. Manifest memuat 46 entri unik; seluruh file ditemukan dan tidak ada entri duplikat.
+5. Struktur tabel backlog, status DOC-001, dan status/dependensi item terkait telah diperiksa.
+6. README dan manifest diselaraskan pada versi dokumen 0.2.7. File review sementara dipindahkan keluar dari repository.
+
+DISC-009 tetap `In Progress`. Dependensi penyelesaian DISC-009 masih harus dipenuhi sebelum audit kebutuhan dapat ditutup dan baseline kebutuhan disetujui. OQ yang tercatat terbuka tetap terbuka. Tidak ada perubahan source code, arsitektur, database, framework, API, commit, atau push yang dilakukan.
+
+**Commit lokal yang disarankan setelah peninjauan:**
+`docs: close documentation remediation DOC-001 v0.2.7`

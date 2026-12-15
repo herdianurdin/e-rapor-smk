@@ -1,7 +1,7 @@
 # Rancangan e-Rapor SMK
 
 > **Status proyek:** Product Discovery & Requirements — kebutuhan produk sedang dituntaskan
-> **Versi dokumen:** 0.2.4
+> **Versi dokumen:** 0.2.7
 > **Tanggal pembaruan:** 15 Desember 2026
 > **Kurikulum sasaran:** Kurikulum Merdeka
 > **Status implementasi:** belum dimulai
@@ -50,6 +50,7 @@ Login menggunakan username; email bersifat opsional. MFA tidak menjadi kebutuhan
 - Rapor PKL terperinci, catatan pembimbing/instruktur, serta rekap kehadiran per penempatan dan total periode.
 - Penerbitan rapor, koreksi berversi, PDF per siswa, dan kebutuhan PDF gabungan kelas yang masih perlu dipastikan.
 - Kenaikan kelas, kelulusan, SKL, transkrip, dan alumni dengan keputusan akhir oleh sekolah.
+- Transkrip mengikuti Kepmendikdasmen 177/2026 dan rujukan penulisan nilai Permendikbudristek 21/2022: daftar mata pelajaran sesuai kurikulum, nilai tiap mata pelajaran pada skala 0–100 dengan pembulatan dua angka desimal, serta ketentuan administrasi penerbitan. Formula nilai lintas semester dan rata-rata pada transkrip/SKL tetap perlu diputuskan.
 - Audit log, notifikasi dalam aplikasi, dashboard berbasis tugas, serta rekomendasi backup/restore.
 - Akses LAN, hosting/VPS, dan Cloudflare Tunnel sebagai opsi tambahan.
 

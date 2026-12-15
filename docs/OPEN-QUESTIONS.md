@@ -6,12 +6,14 @@ Dokumen ini hanya memuat hal yang benar-benar belum diputuskan atau memerlukan v
 
 | ID | Pertanyaan | Dampak |
 |---|---|---|
-| OQ-002 | Bagaimana pembulatan nilai akhir dan presisi penyimpanan? | Konsistensi nilai rapor dan transkrip |
+| OQ-002 | Bagaimana pembulatan nilai akhir dan presisi penyimpanan untuk nilai rapor mata pelajaran, serta bagaimana membedakannya dari pembulatan dua desimal yang diwajibkan untuk nilai per mata pelajaran pada transkrip? | Konsistensi nilai rapor dan transkrip |
 | OQ-003 | Apakah ambang internal semester 1–6 berlaku untuk seluruh mapel, termasuk mapel pilihan/lokal/PKL, atau boleh ada pengecualian? | Analisis kenaikan/kelulusan |
 | OQ-004 | Apakah indikator jumlah mapel di bawah ambang dihitung per semester atau dengan agregasi tertentu sepanjang tahun? | Akurasi peringatan kenaikan kelas |
 | OQ-005 | Apa syarat, proses tindak lanjut, dan konsekuensi status “naik bersyarat” menurut kebijakan sekolah? | Keputusan kenaikan kelas |
-| OQ-006 | Bagaimana rumus nilai transkrip untuk setiap mapel jika terdapat beberapa nilai semester? | Validitas transkrip |
-| OQ-007 | Bagaimana format transkrip resmi yang berlaku diterapkan untuk SMK dan kurikulum sasaran? | Dokumen kelulusan |
+| OQ-006 | Bagaimana nilai transkrip per mata pelajaran ditentukan ketika tersedia nilai dari beberapa semester, dan bagaimana rata-rata nilai peserta didik pada transkrip dihitung agar sama dengan rata-rata yang dicantumkan pada SKL? Ketentuan pembulatan dua desimal tidak dengan sendirinya menetapkan formula agregasi tersebut. | Validitas transkrip dan konsistensi SKL |
+| OQ-007 | Bagaimana data mata pelajaran sekolah dipetakan ke daftar mata pelajaran sesuai kurikulum yang berlaku dan format isian transkrip yang ditetapkan Kementerian, terutama jika nama/struktur mata pelajaran berubah antarperiode? | Ketepatan isi transkrip |
+| OQ-029 | Bagaimana sistem memperlakukan nilai rapor jika satu atau lebih komponen aktif (RTP, STS, SAS) belum terisi? Kapan nilai boleh ditampilkan sebagai sementara, kapan dianggap lengkap, dan kapan penilaian boleh difinalisasi? | Akurasi nilai rapor, kelengkapan, dan pencegahan nilai semu |
+| OQ-030 | Kriteria apa yang menentukan TP/capaian yang dipilih untuk membentuk deskripsi otomatis, termasuk ketika hasil beberapa TP berbeda atau tidak seluruh TP memiliki bukti yang cukup? | Akurasi, keterlacakan, dan kualitas deskripsi capaian |
 
 ## Prioritas menengah
 

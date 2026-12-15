@@ -45,11 +45,12 @@ Hak akses mengikuti penugasan dan tanggung jawab, bukan hanya label “Guru”. 
 | Guru mata pelajaran | TP dan nilai mapel/rombel yang ditugaskan |
 | Wali kelas | Data administrasi, kehadiran, kelengkapan rapor, penerbitan rapor rombel binaan |
 | Pembina ekstrakurikuler | Kegiatan dan peserta yang ditugaskan |
-| Koordinator/fasilitator kokurikuler | Kegiatan/kelompok dan asesmen sesuai penugasan; pembagian kewenangan final masih perlu dirinci |
-| Pembimbing PKL | Kelompok dan siswa bimbingannya |
+| Koordinator kokurikuler | Satu kegiatan/kelompok yang menjadi tanggung jawabnya; memeriksa, mengoreksi, menggabungkan, dan menyelesaikan hasil akhir |
+| Fasilitator kokurikuler | Kegiatan/kelompok dan peserta yang ditugaskan; mencatat pengamatan/penilaian sebagai masukan kepada koordinator |
+| Pembimbing PKL | Siswa yang ditugaskan kepadanya sepanjang seluruh periode dan semua penempatan PKL siswa tersebut |
 | Administrator | Pengelolaan lintas kelas pada sekolah yang sama |
 
-Satu guru dapat memiliki gabungan akses dari beberapa penugasan. Akses tidak boleh melebar ke seluruh kelas atau modul hanya karena pengguna adalah guru.
+Satu guru dapat memiliki gabungan akses dari beberapa penugasan. Akses tidak boleh melebar ke seluruh kelas atau modul hanya karena pengguna adalah guru. Satu siswa hanya memiliki satu guru pembimbing internal untuk seluruh periode PKL, termasuk bila periode tersebut mencakup beberapa penempatan.
 
 ## 6. Aktivitas penting
 
